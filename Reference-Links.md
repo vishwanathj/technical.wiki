@@ -1,0 +1,115 @@
+https://wiki.linuxfoundation.org/networking/bridge
+http://phpfunk.com/uncategorized/cidr-notation-explained-simply
+https://wiki.archlinux.org/index.php/Network_Debugging
+https://wiki.archlinux.org/index.php/MAC_address_spoofing
+http://searchsdn.techtarget.com/definition/network-functions-virtualization-NFV
+http://www.telecomlighthouse.com/a-beginners-guide-to-nfv-management-orchestration-mano/
+http://www.innervoice.in/blogs/2014/03/10/introduction-nfv/
+https://www.sdxcentral.com/flow/nfv-and-sdn-for-dummies/
+http://searchsdn.techtarget.com/feature/Is-service-agility-the-payoff-in-network-functions-virtualization
+http://searchsdn.techtarget.com/tip/What-do-we-need-from-NFV-orchestration
+http://searchsdn.techtarget.com/tip/Are-OpenStack-and-NFV-MANO-interchangeable
+http://searchsdn.techtarget.com/news/2240221030/Do-OpenDaylight-and-OpenStack-compete-or-complement
+http://searchsdn.techtarget.com/feature/Layer-4-7-network-orchestration-Are-we-there-yet
+https://www.sdxcentral.com/articles/contributed/wanted-one-copy-nfv-orchestration-dummies/2014/07/
+https://www.sdxcentral.com/resources/nfv/nfv-mano/
+http://innovation.verizon.com/content/dam/vic/PDF/Verizon_SDN-NFV_Reference_Architecture.pdf
+http://www.ietf.org/edu/documents/82-RoutingBridgingSwitching-Perlman.pdf
+https://tools.ietf.org/id/draft-ietf-opsawg-service-model-explained-00.html#rfc.section.2
+http://netcert.tripod.com/ccna/internetworking/lanseg.html
+
+YANG and NETCONF
+http://www.telecomlighthouse.com/can-netconf-yang-save-network-disasters/
+http://forums.juniper.net/t5/Automation/Netconf-and-YANG-explained-in-a-layman-s-term/ba-p/280280
+NETCONF and YANG Tutorial part 1 : Introduction
+NETCONF and YANG Tutorial part 2: NETCONF  
+NETCONF and YANG Tutorial part 3: YANG
+http://www.naailmalick.com/sdn-world/netconf-protocol-tutorial
+http://www.tail-f.com/education/what-is-netconf/
+http://forums.juniper.net/t5/Automation/Netconf-and-YANG-explained-in-a-layman-s-term/ba-p/280280
+
+IPTables
+ http://lubos.rendek.org/remove-all-iptables-prerouting-nat-rules/
+ https://www.digitalocean.com/community/tutorials/how-to-list-and-delete-iptables-firewall-rules
+
+http://superuser.com/questions/370965/how-can-i-check-which-ports-are-busy-and-which-ports-are-free-on-my-linux-machine
+
+https://www.digitalnewsasia.com/insights/network-transformation-with-the-new-ip
+
+http://www.comptechdoc.org/independent/networking/guide/netrouting.html
+
+
+
+OSI Model --> http://www.comptechdoc.org/independent/networking/protocol/protlayers.html
+
+SDN Links
+==========
+https://www.sdxcentral.com/flow/sdn-software-defined-networking/
+http://www.techradar.com/news/networking/determining-the-need-for-software-defined-networking-1253463
+http://opensource.com/business/14/6/integrating-openstack-and-opendaylight
+https://www.sdncentral.com/resources/sdn/what-the-definition-of-software-defined-networking-sdn/
+http://www.thestar.com.my/tech/tech-opinion/2016/02/18/sdn-and-nfv-defining-two-different-aspects-of-the-future-of-networking/
+http://searchsdn.techtarget.com/tip/How-SDN-and-NFV-simplify-network-service-chain-provisioning
+https://www.blackhat.com/docs/us-16/materials/us-16-Yoon-Attacking-SDN-Infrastructure-Are-We-Ready-For-The-Next-Gen-Networking.pdf
+https://tools.ietf.org/id/draft-ietf-opsawg-service-model-explained-00.html#rfc.section.2
+https://wiki.opendaylight.org/view/OpenDaylight_Controller:MD-SAL:Explained
+https://wiki.opendaylight.org/view/OpenDaylight_Controller:_SAL_Architecture_Overview
+
+OVS links
+=========
+http://blog.scottlowe.org/2012/11/07/using-vlans-with-ovs-and-libvirt/
+https://github.com/openvswitch/ovs/blob/master/WHY-OVS.md
+http://blog.scottlowe.org/2013/05/07/using-gre-tunnels-with-open-vswitch/
+http://blog.scottlowe.org/2012/10/04/some-insight-into-open-vswitch-configuration/
+http://blog.scottlowe.org/2013/05/07/using-gre-tunnels-with-open-vswitch/
+http://blog.scottlowe.org/2012/10/19/vlans-with-open-vswitch-fake-bridges/
+http://blog.scottlowe.org/2013/05/15/examining-open-vswitch-traffic-patterns/
+http://networkstatic.net/openflow-openvswitch-lab/
+http://archive.openflow.org/documents/openflow-wp-latest.pdf
+https://blog.russellbryant.net/2016/11/11/ovn-logical-flows-and-ovn-trace/ - Great example of tracing flows
+
+Resuming large SCP file transfer ==> http://yyab.wordpress.com/2006/12/18/resume-a-large-scp-transfer/
+
+Misc Links
+==========
+http://community.brocade.com/t5/Service-Providers/OpenFlow-What-s-it-good-for/ba-p/86561
+http://www.infoworld.com/article/3077875/linux/containers-101-docker-fundamentals.html
+https://martinfowler.com/articles/microservices.html
+http://blog.nigelpoulton.com/demystifying-docker-overlay-networking/
+https://www.slideshare.net/rajdeep/introduction-to-kubernetes?from_m_app=ios
+https://www.slideshare.net/CJCullen/kubernetes-networking-55835829?from_m_app=ios
+https://stefanprodan.com/2016/a-monitoring-solution-for-docker-hosts-containers-and-containerized-services/
+https://www.slideshare.net/openstackil/openstack-israel-meetup-project-kuryr-bringing-container-networking-to-neutron?from_m_app=ios
+https://www.slideshare.net/spnewman/principles-of-microservices-ndc-2014?from_m_app=ios
+https://success.docker.com/Architecture/Docker_Reference_Architecture%3A_Designing_Scalable%2C_Portable_Docker_Container_Networks
+https://thenewstack.io/kubernetes-an-overview/
+http://www.mellanox.com/blog/2016/12/three-ways-asap2-beats-dpdk-for-cloud-and-nfv/
+http://networkop.co.uk/blog/2016/12/10/ovn-part2/
+http://superuser.openstack.org/articles/openvswitch-openstack-sdn/
+https://www.manageengine.com/network-monitoring/what-is-snmp.html
+https://jvns.ca/blog/2016/12/22/container-networking/
+https://dzone.com/articles/monitoring-openstack-with-the-elk-stack
+https://blog.docker.com/2016/12/understanding-docker-networking-drivers-use-cases/
+http://blog.apstra.com/sdn-what-it-should-have-been
+https://medium.com/@nagarwal/understanding-the-docker-internals-7ccb052ce9fe#.bl5gvcxsa
+http://www.networkcomputing.com/data-centers/whats-next-openflow/1312384588
+https://thenewstack.io/vmware-foresees-future-photon-kubernetes-nsx-work-bare-metal/
+https://thenewstack.io/apache-kafka-primer/
+http://training.play-with-docker.com/swarm-mode-intro/
+https://www.linkedin.com/pulse/opnfv-overview-how-build-lab-part-1-karim-okasha
+https://content.pivotal.io/blog/understanding-when-to-use-rabbitmq-or-apache-kafka?utm_source=social&account_id&utm_medium=TWITTER&pivotal&utm_campaign=partner_ecosystem&20170426
+https://www.slideshare.net/dnene/rest-representational-state-transfer-explained?from_m_app=ios
+https://blogs.cisco.com/getyourbuildon/yang-opensource-tools-for-data-modeling-driven-management?dysig_tid=82007d08622f4f078ade570e96202125&POSITION=DynamicSignal&REFERRING_SITE=LinkedIn&CREATIVE=32012&COUNTRY=&POSTID=84346892-452c-490d-9af1-ca5731699b38
+
+Mac headset troubleshooting:
+http://www.hightechdad.com/2011/02/10/no-output-audio-devices-suddenly-on-your-apple-macbook-macbook-pro-or-macbook-air-try-these-7-fixes/
+
+CPU, vCPUs, Cores Explained
+===========================
+https://www.youtube.com/watch?v=tnh_UO9aZ94
+http://www.teqlog.com/core-vs-cpu-socket-chip-processor-difference-comparison.html
+https://scalibq.wordpress.com/2012/06/01/multi-core-and-multi-threading/
+
+IRC commands
+http://www.ircbeginner.com/ircinfo/ircc-commands.html
+http://www.mirc.com/ircintro.html
