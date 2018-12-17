@@ -113,3 +113,32 @@ https://scalibq.wordpress.com/2012/06/01/multi-core-and-multi-threading/
 IRC commands
 http://www.ircbeginner.com/ircinfo/ircc-commands.html
 http://www.mirc.com/ircintro.html
+
+REST LINKS
+https://codeplanet.io/principles-good-restful-api-design/
+
+VNF Performance and Stress Test
+https://www.ietf.org/proceedings/91/slides/slides-91-sdnrg-4.pdf
+http://www.ewh.ieee.org/soc/cpmt/tc12/fdip02/Packaging_public.pdf
+http://www.cyberciti.biz/faq/stress-test-linux-unix-server-with-stress-ng/
+https://www.ietf.org/proceedings/90/slides/slides-90-bmwg-7.pdf
+http://www.overturenetworks.com/wp-content/uploads/2015/08/Overture_NFV_Performance_TestResults_Final.pdf
+https://www.google.com/?gws_rd=ssl#q=VNF+performance+
+http://blogs.windriver.com/wind_river_blog/2015/07/to-do-today-boost-my-vnfs-performance-and-then-leave-work-in-time-to-beat-the-traffic.html
+Command to load a cpu --> dd if=/dev/zero of=/dev/null
+
+OpenWRT --> http://downloads.openwrt.org/kamikaze/docs/openwrt.html
+
+GIT related
+http://www.siteground.com/tutorials/git/commands.htm
+http://gitreal.codeschool.com/?utm_source=github&utm_medium=codeschool_option&utm_campaign=trygit
+https://github.com/tiimgreen/github-cheat-sheet
+Reversing a patch ==> https://www.drupal.org/patch/reverse  ==> git apply -R path/file.patch
+
+I/O Based NUMA Scheduling --> https://specs.openstack.org/openstack/nova-specs/specs/kilo/implemented/input-output-based-numa-scheduling.html
+Page Caching -->  http://www.tldp.org/LDP/tlk/mm/memory.html
+CPU Pinning
+https://networkbuilders.intel.com/docs/CPU_Pinning_With_Openstack_nova.pdf
+http://docs.openstack.org/developer/nova/testing/libvirt-numa.html
+http://askubuntu.com/questions/165075/how-to-get-isolcpus-kernel-parameter-working-with-precise-12-04-amd64
+http://www.hecticgeek.com/2012/03/assign-process-cpu-ubuntu-linux/
