@@ -142,3 +142,7 @@ https://networkbuilders.intel.com/docs/CPU_Pinning_With_Openstack_nova.pdf
 http://docs.openstack.org/developer/nova/testing/libvirt-numa.html
 http://askubuntu.com/questions/165075/how-to-get-isolcpus-kernel-parameter-working-with-precise-12-04-amd64
 http://www.hecticgeek.com/2012/03/assign-process-cpu-ubuntu-linux/
+
+Linux Network Routing
+---------------------
+https://opensource.com/business/16/8/introduction-linux-network-routing
