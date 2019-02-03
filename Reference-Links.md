@@ -146,3 +146,7 @@ http://www.hecticgeek.com/2012/03/assign-process-cpu-ubuntu-linux/
 Linux Network Routing
 ---------------------
 https://opensource.com/business/16/8/introduction-linux-network-routing
+
+REST Links
+-----------
+https://www.vinaysahni.com/best-practices-for-a-pragmatic-restful-api
