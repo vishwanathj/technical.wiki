@@ -1,0 +1,1 @@
+https://github.com/cloudfoundry/cc-api-v3-style-guide#pagination
