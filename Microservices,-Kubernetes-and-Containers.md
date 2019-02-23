@@ -6,6 +6,7 @@ https://dzone.com/articles/design-patterns-for-microservice-communication
 
 Kubernetes
 ----------
+https://linuxhint.com/install-minikube-ubuntu/
 
 Containers
 ----------
