@@ -8,6 +8,7 @@ Kubernetes
 ----------
 https://linuxhint.com/install-minikube-ubuntu/
 https://medium.com/@claudiopro/getting-started-with-kubernetes-via-minikube-ada8c7a29620
+Command to Delete all deployments: kubectl delete --namespace default --all deployments
 
 Containers
 ----------
