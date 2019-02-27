@@ -6,6 +6,8 @@ https://dzone.com/microservices-news-tutorials-tools
 
 https://dzone.com/articles/design-patterns-for-microservice-communication
 
+http://goinbigdata.com/how-to-create-health-check-for-restful-microservice-in-golang/
+
 Kubernetes
 ----------
 https://linuxhint.com/install-minikube-ubuntu/
