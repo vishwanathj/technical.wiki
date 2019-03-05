@@ -22,3 +22,4 @@ https://stackoverflow.com/questions/47173463/how-to-access-local-kubernetes-mini
 
 Containers
 ----------
+ - command to run a container by mounting the current directory as a volume ==> docker run -it -v ${PWD}:/tmp vishwanathj/vish-ansible:16.04 bash
