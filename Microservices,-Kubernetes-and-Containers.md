@@ -18,5 +18,7 @@ Command to Delete all deployments: kubectl delete --namespace default --all depl
 
 https://www.mirantis.com/blog/multi-container-pods-and-container-communication-in-kubernetes/
 
+https://stackoverflow.com/questions/47173463/how-to-access-local-kubernetes-minikube-dashboard-remotely
+
 Containers
 ----------
