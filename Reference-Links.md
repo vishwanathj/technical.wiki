@@ -152,3 +152,7 @@ REST Links
 https://www.vinaysahni.com/best-practices-for-a-pragmatic-restful-api
 https://hackernoon.com/restful-api-designing-guidelines-the-best-practices-60e1d954e7c9
 https://blog.mwaysolutions.com/2014/06/05/10-best-practices-for-better-restful-api/
+
+SWAGGER Links
+=============
+https://gist.github.com/arno-di-loreto/5a3df2250721fb154060
