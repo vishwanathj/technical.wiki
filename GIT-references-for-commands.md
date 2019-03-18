@@ -1,0 +1,1 @@
+Deleting a branch --> https://www.git-tower.com/learn/git/faq/delete-remote-branch
