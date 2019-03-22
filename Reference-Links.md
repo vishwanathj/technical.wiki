@@ -156,3 +156,7 @@ https://blog.mwaysolutions.com/2014/06/05/10-best-practices-for-better-restful-a
 SWAGGER Links
 =============
 https://gist.github.com/arno-di-loreto/5a3df2250721fb154060
+
+Linux Standards related
+=============
+https://stackoverflow.com/questions/1510104/where-to-store-application-data-non-user-specific-on-linux
