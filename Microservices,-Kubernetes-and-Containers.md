@@ -26,4 +26,4 @@ Containers
 ----------
  - command to run a container by mounting the current directory as a volume ==> docker run -it -v ${PWD}:/tmp vishwanathj/vish-ansible:16.04 bash
 
-- Docker inside docker ==> https://itnext.io/docker-in-docker-521958d34efd
+- Docker inside docker ==> https://itnext.io/docker-in-docker-521958d34efd E.g; docker run -it -v ~/.ssh:/root/.ssh -v /var/run/docker.sock:/var/run/docker.sock container_image bash
