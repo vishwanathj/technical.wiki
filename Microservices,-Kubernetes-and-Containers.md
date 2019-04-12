@@ -10,6 +10,8 @@ http://goinbigdata.com/how-to-create-health-check-for-restful-microservice-in-go
 
 https://hackernoon.com/monitoring-containerized-microservices-with-a-centralized-logging-architecture-ba6771c1971a
 
+https://github.com/maxyermayank/docker-compose-elasticsearch-kibana/blob/master/docker-compose.yml
+
 Kubernetes
 ----------
 https://linuxhint.com/install-minikube-ubuntu/
