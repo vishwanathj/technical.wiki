@@ -12,6 +12,8 @@ https://hackernoon.com/monitoring-containerized-microservices-with-a-centralized
 
 https://github.com/maxyermayank/docker-compose-elasticsearch-kibana/blob/master/docker-compose.yml
 
+https://elk-docker.readthedocs.io/
+
 Kubernetes
 ----------
 https://linuxhint.com/install-minikube-ubuntu/
