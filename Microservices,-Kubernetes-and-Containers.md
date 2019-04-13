@@ -14,6 +14,8 @@ https://github.com/maxyermayank/docker-compose-elasticsearch-kibana/blob/master/
 
 https://elk-docker.readthedocs.io/
 
+https://medium.com/@sece.cosmin/docker-logs-with-elastic-stack-elk-filebeat-50e2b20a27c6
+
 Kubernetes
 ----------
 https://linuxhint.com/install-minikube-ubuntu/
