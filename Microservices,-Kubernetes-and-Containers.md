@@ -16,6 +16,8 @@ https://elk-docker.readthedocs.io/
 
 https://medium.com/@sece.cosmin/docker-logs-with-elastic-stack-elk-filebeat-50e2b20a27c6
 
+https://logz.io/blog/metricbeat-tutorial/
+
 Kubernetes
 ----------
 https://linuxhint.com/install-minikube-ubuntu/
