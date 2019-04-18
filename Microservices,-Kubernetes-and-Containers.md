@@ -32,6 +32,8 @@ https://stackoverflow.com/questions/47173463/how-to-access-local-kubernetes-mini
 
 https://docs.ansible.com/ansible/latest/modules/k8s_module.html
 
+https://blog.logrocket.com/comparing-kubernetes-across-cloud-providers-gcp-aws-azure-f7653730cd09
+
 Containers
 ----------
  - command to run a container by mounting the current directory as a volume ==> docker run -it -v ${PWD}:/tmp vishwanathj/vish-ansible:16.04 bash
