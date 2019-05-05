@@ -40,6 +40,8 @@ https://hackernoon.com/deployment-of-full-scale-elk-stack-to-kubernetes-6f38f6c5
 
 https://crondev.com/elk-stack-kubernetes/
 
+https://github.com/instrumenta/kubeval
+
 Containers
 ----------
  - command to run a container by mounting the current directory as a volume ==> docker run -it -v ${PWD}:/tmp vishwanathj/vish-ansible:16.04 bash
