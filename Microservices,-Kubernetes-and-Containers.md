@@ -44,6 +44,8 @@ https://github.com/instrumenta/kubeval
 
 https://github.com/pires/kubernetes-elasticsearch-cluster
 
+https://engineering.udacity.com/high-performance-elk-with-kubernetes-part-1-1d09f41a4ce2
+
 Containers
 ----------
  - command to run a container by mounting the current directory as a volume ==> docker run -it -v ${PWD}:/tmp vishwanathj/vish-ansible:16.04 bash
