@@ -50,6 +50,8 @@ https://www.learnitguide.net/2019/01/install-kubernetes-cluster-using-ansible.ht
 
 https://ahmet.im/blog/mastering-kubeconfig/
 
+https://docs.fluentd.org/v0.12/articles/kubernetes-fluentd
+
 Containers
 ----------
  - command to run a container by mounting the current directory as a volume ==> docker run -it -v ${PWD}:/tmp vishwanathj/vish-ansible:16.04 bash
