@@ -1,0 +1,11 @@
+https://hackernoon.com/monitoring-containerized-microservices-with-a-centralized-logging-architecture-ba6771c1971a
+
+https://github.com/maxyermayank/docker-compose-elasticsearch-kibana/blob/master/docker-compose.yml
+
+https://elk-docker.readthedocs.io/
+
+https://medium.com/@sece.cosmin/docker-logs-with-elastic-stack-elk-filebeat-50e2b20a27c6
+
+https://logz.io/blog/metricbeat-tutorial/
+
+https://github.com/cosminseceleanu/tutorials
