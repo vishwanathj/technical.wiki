@@ -10,6 +10,8 @@ http://goinbigdata.com/how-to-create-health-check-for-restful-microservice-in-go
 
 https://www.nginx.com/blog/service-discovery-in-a-microservices-architecture/
 
+https://ewanvalentine.io/microservices-in-golang-part-1/
+
 Kubernetes
 ----------
 https://linuxhint.com/install-minikube-ubuntu/
