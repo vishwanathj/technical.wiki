@@ -15,3 +15,5 @@ https://crondev.com/elk-stack-kubernetes/
 https://github.com/komljen/docker-filebeat
 
 https://www.docker.elastic.co
+
+https://github.com/elastic/examples
