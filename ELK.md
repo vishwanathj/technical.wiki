@@ -17,3 +17,7 @@ https://github.com/komljen/docker-filebeat
 https://www.docker.elastic.co
 
 https://github.com/elastic/examples
+
+https://docs.fluentd.org/v0.12/articles/kubernetes-fluentd
+
+https://github.com/jswidler/elasticsearch-kubed
