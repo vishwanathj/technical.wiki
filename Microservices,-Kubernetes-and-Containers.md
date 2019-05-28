@@ -42,9 +42,7 @@ https://www.learnitguide.net/2019/01/install-kubernetes-cluster-using-ansible.ht
 
 https://ahmet.im/blog/mastering-kubeconfig/
 
-https://docs.fluentd.org/v0.12/articles/kubernetes-fluentd
 
-https://github.com/jswidler/elasticsearch-kubed
 
 Containers
 ----------
