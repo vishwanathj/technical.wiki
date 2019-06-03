@@ -20,4 +20,4 @@ https://github.com/elastic/examples
 
 https://docs.fluentd.org/v0.12/articles/kubernetes-fluentd
 
-https://github.com/jswidler/elasticsearch-kubed
+https://github.com/jswidler/elasticsearch-kubed (create docker image from https://github.com/vishwanathj/dockerrepo/blob/master/Dockerfile-python36-jinja2.yaml to execute the config-templates.py script)
