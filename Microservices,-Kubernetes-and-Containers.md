@@ -12,6 +12,8 @@ https://www.nginx.com/blog/service-discovery-in-a-microservices-architecture/
 
 https://ewanvalentine.io/microservices-in-golang-part-1/
 
+https://specify.io/concepts/microservices
+
 Kubernetes
 ----------
 https://linuxhint.com/install-minikube-ubuntu/
