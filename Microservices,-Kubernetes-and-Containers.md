@@ -6,6 +6,8 @@ https://dzone.com/microservices-news-tutorials-tools
 
 https://dzone.com/articles/design-patterns-for-microservice-communication
 
+https://dzone.com/articles/microservices-in-practice-1
+
 http://goinbigdata.com/how-to-create-health-check-for-restful-microservice-in-golang/
 
 https://www.nginx.com/blog/service-discovery-in-a-microservices-architecture/
