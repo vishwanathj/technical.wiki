@@ -14,6 +14,8 @@ https://ewanvalentine.io/microservices-in-golang-part-1/
 
 https://specify.io/concepts/microservices
 
+https://thesai.org/Downloads/Volume9No8/Paper_4-Comparison_of_Event_Choreography.pdf
+
 Kubernetes
 ----------
 https://linuxhint.com/install-minikube-ubuntu/
