@@ -163,3 +163,7 @@ https://gist.github.com/arno-di-loreto/5a3df2250721fb154060
 Linux Standards related
 =============
 https://stackoverflow.com/questions/1510104/where-to-store-application-data-non-user-specific-on-linux
+
+Libvirt related
+===============
+https://libvirt.org/bindings.html
