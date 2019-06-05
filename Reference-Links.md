@@ -155,6 +155,7 @@ https://blog.mwaysolutions.com/2014/06/05/10-best-practices-for-better-restful-a
 https://techbeacon.com/app-dev-testing/guide-restful-api-design-35-must-reads
 https://medium.com/@schneidenbach/restful-api-best-practices-and-common-pitfalls-7a83ba3763b5
 https://www.ics.uci.edu/~fielding/pubs/dissertation/rest_arch_style.htm
+https://github.com/cloudfoundry/cc-api-v3-style-guide#pagination
 
 SWAGGER Links
 =============
