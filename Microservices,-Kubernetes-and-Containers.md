@@ -50,6 +50,7 @@ https://www.learnitguide.net/2019/01/install-kubernetes-cluster-using-ansible.ht
 
 https://ahmet.im/blog/mastering-kubeconfig/
 
+https://www.ianlewis.org/en/using-kubernetes-health-checks
 
 
 Containers
