@@ -52,6 +52,8 @@ https://ahmet.im/blog/mastering-kubeconfig/
 
 https://www.ianlewis.org/en/using-kubernetes-health-checks
 
+https://carlos.mendible.com/2018/03/20/secure-your-kubernetes-services-with-nginx-ingress-controller-tls-and-more/
+
 
 Containers
 ----------
