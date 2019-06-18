@@ -54,6 +54,7 @@ https://www.ianlewis.org/en/using-kubernetes-health-checks
 
 https://carlos.mendible.com/2018/03/20/secure-your-kubernetes-services-with-nginx-ingress-controller-tls-and-more/
 
+https://leadwithoutatitle.wordpress.com/2018/03/05/how-to-deploy-mongodb-with-persistent-volume-in-kubernetes/
 
 Containers
 ----------
