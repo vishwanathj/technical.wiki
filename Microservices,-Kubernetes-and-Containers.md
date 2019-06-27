@@ -56,6 +56,9 @@ https://carlos.mendible.com/2018/03/20/secure-your-kubernetes-services-with-ngin
 
 https://leadwithoutatitle.wordpress.com/2018/03/05/how-to-deploy-mongodb-with-persistent-volume-in-kubernetes/
 
+kubernetes sample commands:
+- kubectl get pod <pod_name> -o yaml
+
 Containers
 ----------
  - command to run a container by mounting the current directory as a volume ==> docker run -it -v ${PWD}:/tmp vishwanathj/vish-ansible:16.04 bash
