@@ -56,6 +56,8 @@ https://carlos.mendible.com/2018/03/20/secure-your-kubernetes-services-with-ngin
 
 https://leadwithoutatitle.wordpress.com/2018/03/05/how-to-deploy-mongodb-with-persistent-volume-in-kubernetes/
 
+https://kubernetes.io/docs/reference/generated/kubernetes-api/v1.15/
+
 kubernetes sample commands:
 - kubectl get pod <pod_name> -o yaml
 
