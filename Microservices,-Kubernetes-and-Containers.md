@@ -58,6 +58,8 @@ https://leadwithoutatitle.wordpress.com/2018/03/05/how-to-deploy-mongodb-with-pe
 
 https://kubernetes.io/docs/reference/generated/kubernetes-api/v1.15/
 
+https://blog.sourcerer.io/a-kubernetes-quick-start-for-people-who-know-just-enough-about-docker-to-get-by-71c5933b4633
+
 kubernetes sample commands:
 - kubectl get pod <pod_name> -o yaml
 
