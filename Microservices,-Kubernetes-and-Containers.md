@@ -62,6 +62,8 @@ https://blog.sourcerer.io/a-kubernetes-quick-start-for-people-who-know-just-enou
 
 https://github.com/kubernetes/community/tree/master/contributors/design-proposals
 
+https://github.com/kubernetes/community/blob/master/contributors/devel/sig-architecture/api-conventions.md
+
 kubernetes sample commands:
 - kubectl get pod <pod_name> -o yaml
 
