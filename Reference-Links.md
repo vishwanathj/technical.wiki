@@ -103,6 +103,7 @@ https://blogs.cisco.com/getyourbuildon/yang-opensource-tools-for-data-modeling-d
 
 Mac headset troubleshooting:
 http://www.hightechdad.com/2011/02/10/no-output-audio-devices-suddenly-on-your-apple-macbook-macbook-pro-or-macbook-air-try-these-7-fixes/
+Ubuntu Hostname change permanently ---> https://linuxize.com/post/how-to-change-hostname-on-ubuntu-18-04/
 
 CPU, vCPUs, Cores Explained
 ===========================
