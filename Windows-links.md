@@ -1,1 +1,2 @@
 - https://www.chrislagreca.com/2018/12/quick-setup-ubuntu-server-18-04-lts-on-hyper-v/
+- https://techjourney.net/how-to-clone-vm-virtual-machine-in-hyper-v/
