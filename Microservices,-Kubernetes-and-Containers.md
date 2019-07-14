@@ -64,6 +64,8 @@ https://github.com/kubernetes/community/tree/master/contributors/design-proposal
 
 https://github.com/kubernetes/community/blob/master/contributors/devel/sig-architecture/api-conventions.md
 
+https://medium.com/@wso2tech/configure-local-kubectl-to-access-remote-kubernetes-cluster-ee78feff2d6d
+
 kubernetes sample commands:
 - kubectl get pod <pod_name> -o yaml
 
@@ -72,3 +74,5 @@ Containers
  - command to run a container by mounting the current directory as a volume ==> docker run -it -v ${PWD}:/tmp vishwanathj/vish-ansible:16.04 bash
 
 - Docker inside docker ==> https://itnext.io/docker-in-docker-521958d34efd E.g; docker run -it -v ~/.ssh:/root/.ssh -v /var/run/docker.sock:/var/run/docker.sock container_image bash
+
+- http://unitstep.net/blog/2015/12/21/accessing-the-host-filesystem-from-a-docker-container-on-os-x-or-windows/
