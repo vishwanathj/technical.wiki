@@ -70,6 +70,8 @@ https://www.digitalocean.com/community/tutorials/how-to-create-a-kubernetes-clus
 
 https://medium.com/@salqadri/build-your-own-multi-node-kubernetes-cluster-with-monitoring-346a7e2ef6e2
 
+https://www.profiq.com/kubernetes-cluster-setup-using-virtual-machines/
+
 kubernetes sample commands:
 - kubectl get pod <pod_name> -o yaml
 
