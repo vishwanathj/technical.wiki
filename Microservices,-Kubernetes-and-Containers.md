@@ -68,6 +68,8 @@ https://medium.com/@wso2tech/configure-local-kubectl-to-access-remote-kubernetes
 
 https://www.digitalocean.com/community/tutorials/how-to-create-a-kubernetes-cluster-using-kubeadm-on-ubuntu-18-04
 
+https://medium.com/@salqadri/build-your-own-multi-node-kubernetes-cluster-with-monitoring-346a7e2ef6e2
+
 kubernetes sample commands:
 - kubectl get pod <pod_name> -o yaml
 
