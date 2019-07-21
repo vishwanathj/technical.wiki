@@ -72,6 +72,8 @@ https://medium.com/@salqadri/build-your-own-multi-node-kubernetes-cluster-with-m
 
 https://www.profiq.com/kubernetes-cluster-setup-using-virtual-machines/
 
+https://blog.laputa.io/kubernetes-flannel-networking-6a1cb1f8ec7c
+
 kubernetes sample commands:
 - kubectl get pod <pod_name> -o yaml
 
