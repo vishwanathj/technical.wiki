@@ -1,4 +1,5 @@
 https://wiki.linuxfoundation.org/networking/bridge
+
 http://phpfunk.com/uncategorized/cidr-notation-explained-simply
 https://wiki.archlinux.org/index.php/Network_Debugging
 https://wiki.archlinux.org/index.php/MAC_address_spoofing
@@ -147,6 +148,8 @@ http://www.hecticgeek.com/2012/03/assign-process-cpu-ubuntu-linux/
 Linux Network Routing
 ---------------------
 https://opensource.com/business/16/8/introduction-linux-network-routing
+
+https://sumantjsr.blogspot.com/2012/03/fix-for-error-network-device-not.html (fix for Ubuntu wifi issues)
 
 REST Links
 -----------
