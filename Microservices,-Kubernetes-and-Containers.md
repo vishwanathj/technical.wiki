@@ -74,6 +74,8 @@ https://www.profiq.com/kubernetes-cluster-setup-using-virtual-machines/
 
 https://blog.laputa.io/kubernetes-flannel-networking-6a1cb1f8ec7c
 
+https://www.nakivo.com/blog/install-kubernetes-ubuntu/
+
 kubernetes sample commands:
 - kubectl get pod <pod_name> -o yaml
 
