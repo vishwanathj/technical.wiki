@@ -1,0 +1,1 @@
+https://www.acunetix.com/blog/articles/tls-security-what-is-tls-ssl-part-1/
