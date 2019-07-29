@@ -76,6 +76,8 @@ https://blog.laputa.io/kubernetes-flannel-networking-6a1cb1f8ec7c
 
 https://www.nakivo.com/blog/install-kubernetes-ubuntu/
 
+https://medium.com/kubernetes-tutorials/kubernetes-dns-for-services-and-pods-664804211501
+
 kubernetes sample commands:
 - kubectl get pod <pod_name> -o yaml
 
