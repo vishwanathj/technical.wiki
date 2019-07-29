@@ -21,3 +21,5 @@ https://github.com/elastic/examples
 https://docs.fluentd.org/v0.12/articles/kubernetes-fluentd
 
 https://github.com/jswidler/elasticsearch-kubed (create docker image from https://github.com/vishwanathj/dockerrepo/blob/master/Dockerfile-python36-jinja2.yaml to execute the config-templates.py script)
+
+https://medium.com/@maanadev/centralized-logging-in-kubernetes-d5a21ae10c6e
