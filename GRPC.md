@@ -3,3 +3,5 @@
 - https://godoc.org/google.golang.org/grpc/health
 
 - https://medium.com/@akhaku/protobuf-definition-best-practices-87f281576f31
+
+- https://developers.google.com/protocol-buffers/docs/style
