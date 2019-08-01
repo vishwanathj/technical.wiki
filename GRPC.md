@@ -7,3 +7,5 @@
 - https://developers.google.com/protocol-buffers/docs/style
 
 - https://stackoverflow.com/questions/51707877/what-is-the-point-of-google-protobuf-stringvalue
+
+- https://tomasbasham.dev/development/2017/09/13/protocol-buffers-and-optional-values.html
