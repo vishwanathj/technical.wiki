@@ -22,15 +22,9 @@ https://softwareengineering.stackexchange.com/questions/372795/in-microservice-i
 
 Kubernetes
 ----------
-https://linuxhint.com/install-minikube-ubuntu/
-
-https://medium.com/@claudiopro/getting-started-with-kubernetes-via-minikube-ada8c7a29620
-
 Command to Delete all deployments: kubectl delete --namespace default --all deployments
 
 https://www.mirantis.com/blog/multi-container-pods-and-container-communication-in-kubernetes/
-
-https://stackoverflow.com/questions/47173463/how-to-access-local-kubernetes-minikube-dashboard-remotely
 
 https://docs.ansible.com/ansible/latest/modules/k8s_module.html
 
