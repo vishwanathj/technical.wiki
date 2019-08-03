@@ -8,6 +8,12 @@
 
 - http://www.openkb.info/2018/10/how-to-get-started-with-minikube-on-mac.html
 
+- https://linuxhint.com/install-minikube-ubuntu/
+
+- https://medium.com/@claudiopro/getting-started-with-kubernetes-via-minikube-ada8c7a29620
+
+- https://stackoverflow.com/questions/47173463/how-to-access-local-kubernetes-minikube-dashboard-remotely
+
 CLI
 - minikube start --kubernetes-version v1.15.0 --container-runtime=docker --cpus 4 --memory 8192
 - minikube dashboard
