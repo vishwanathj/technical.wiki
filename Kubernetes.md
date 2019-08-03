@@ -48,5 +48,7 @@ https://www.nakivo.com/blog/install-kubernetes-ubuntu/
 
 https://medium.com/kubernetes-tutorials/kubernetes-dns-for-services-and-pods-664804211501
 
+https://sysdig.com/blog/understanding-how-kubernetes-services-dns-work/
+
 kubernetes sample commands:
 - kubectl get pod <pod_name> -o yaml
