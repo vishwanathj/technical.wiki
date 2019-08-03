@@ -1,5 +1,3 @@
-Kubernetes
-----------
 Command to Delete all deployments: kubectl delete --namespace default --all deployments
 
 https://www.mirantis.com/blog/multi-container-pods-and-container-communication-in-kubernetes/
