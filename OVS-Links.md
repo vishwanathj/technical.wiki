@@ -1,0 +1,19 @@
+http://blog.scottlowe.org/2012/11/07/using-vlans-with-ovs-and-libvirt/
+
+https://github.com/openvswitch/ovs/blob/master/WHY-OVS.md
+
+http://blog.scottlowe.org/2013/05/07/using-gre-tunnels-with-open-vswitch/
+
+http://blog.scottlowe.org/2012/10/04/some-insight-into-open-vswitch-configuration/
+
+http://blog.scottlowe.org/2013/05/07/using-gre-tunnels-with-open-vswitch/
+
+http://blog.scottlowe.org/2012/10/19/vlans-with-open-vswitch-fake-bridges/
+
+http://blog.scottlowe.org/2013/05/15/examining-open-vswitch-traffic-patterns/
+
+http://networkstatic.net/openflow-openvswitch-lab/
+
+http://archive.openflow.org/documents/openflow-wp-latest.pdf
+
+https://blog.russellbryant.net/2016/11/11/ovn-logical-flows-and-ovn-trace/ - Great example of tracing flows
