@@ -19,15 +19,6 @@ http://www.ietf.org/edu/documents/82-RoutingBridgingSwitching-Perlman.pdf
 https://tools.ietf.org/id/draft-ietf-opsawg-service-model-explained-00.html#rfc.section.2
 http://netcert.tripod.com/ccna/internetworking/lanseg.html
 
-YANG and NETCONF
-http://www.telecomlighthouse.com/can-netconf-yang-save-network-disasters/
-http://forums.juniper.net/t5/Automation/Netconf-and-YANG-explained-in-a-layman-s-term/ba-p/280280
-NETCONF and YANG Tutorial part 1 : Introduction
-NETCONF and YANG Tutorial part 2: NETCONF  
-NETCONF and YANG Tutorial part 3: YANG
-http://www.naailmalick.com/sdn-world/netconf-protocol-tutorial
-http://www.tail-f.com/education/what-is-netconf/
-http://forums.juniper.net/t5/Automation/Netconf-and-YANG-explained-in-a-layman-s-term/ba-p/280280
 
 IPTables
  http://lubos.rendek.org/remove-all-iptables-prerouting-nat-rules/
@@ -43,31 +34,8 @@ http://www.comptechdoc.org/independent/networking/guide/netrouting.html
 
 OSI Model --> http://www.comptechdoc.org/independent/networking/protocol/protlayers.html
 
-SDN Links
-==========
-https://www.sdxcentral.com/flow/sdn-software-defined-networking/
-http://www.techradar.com/news/networking/determining-the-need-for-software-defined-networking-1253463
-http://opensource.com/business/14/6/integrating-openstack-and-opendaylight
-https://www.sdncentral.com/resources/sdn/what-the-definition-of-software-defined-networking-sdn/
-http://www.thestar.com.my/tech/tech-opinion/2016/02/18/sdn-and-nfv-defining-two-different-aspects-of-the-future-of-networking/
-http://searchsdn.techtarget.com/tip/How-SDN-and-NFV-simplify-network-service-chain-provisioning
-https://www.blackhat.com/docs/us-16/materials/us-16-Yoon-Attacking-SDN-Infrastructure-Are-We-Ready-For-The-Next-Gen-Networking.pdf
-https://tools.ietf.org/id/draft-ietf-opsawg-service-model-explained-00.html#rfc.section.2
-https://wiki.opendaylight.org/view/OpenDaylight_Controller:MD-SAL:Explained
-https://wiki.opendaylight.org/view/OpenDaylight_Controller:_SAL_Architecture_Overview
 
-OVS links
-=========
-http://blog.scottlowe.org/2012/11/07/using-vlans-with-ovs-and-libvirt/
-https://github.com/openvswitch/ovs/blob/master/WHY-OVS.md
-http://blog.scottlowe.org/2013/05/07/using-gre-tunnels-with-open-vswitch/
-http://blog.scottlowe.org/2012/10/04/some-insight-into-open-vswitch-configuration/
-http://blog.scottlowe.org/2013/05/07/using-gre-tunnels-with-open-vswitch/
-http://blog.scottlowe.org/2012/10/19/vlans-with-open-vswitch-fake-bridges/
-http://blog.scottlowe.org/2013/05/15/examining-open-vswitch-traffic-patterns/
-http://networkstatic.net/openflow-openvswitch-lab/
-http://archive.openflow.org/documents/openflow-wp-latest.pdf
-https://blog.russellbryant.net/2016/11/11/ovn-logical-flows-and-ovn-trace/ - Great example of tracing flows
+
 
 Resuming large SCP file transfer ==> http://yyab.wordpress.com/2006/12/18/resume-a-large-scp-transfer/
 
@@ -116,8 +84,6 @@ IRC commands
 http://www.ircbeginner.com/ircinfo/ircc-commands.html
 http://www.mirc.com/ircintro.html
 
-REST LINKS
-https://codeplanet.io/principles-good-restful-api-design/
 
 VNF Performance and Stress Test
 https://www.ietf.org/proceedings/91/slides/slides-91-sdnrg-4.pdf
@@ -131,11 +97,6 @@ Command to load a cpu --> dd if=/dev/zero of=/dev/null
 
 OpenWRT --> http://downloads.openwrt.org/kamikaze/docs/openwrt.html
 
-GIT related
-http://www.siteground.com/tutorials/git/commands.htm
-http://gitreal.codeschool.com/?utm_source=github&utm_medium=codeschool_option&utm_campaign=trygit
-https://github.com/tiimgreen/github-cheat-sheet
-Reversing a patch ==> https://www.drupal.org/patch/reverse  ==> git apply -R path/file.patch
 
 I/O Based NUMA Scheduling --> https://specs.openstack.org/openstack/nova-specs/specs/kilo/implemented/input-output-based-numa-scheduling.html
 Page Caching -->  http://www.tldp.org/LDP/tlk/mm/memory.html
@@ -151,19 +112,7 @@ https://opensource.com/business/16/8/introduction-linux-network-routing
 
 https://sumantjsr.blogspot.com/2012/03/fix-for-error-network-device-not.html (fix for Ubuntu wifi issues)
 
-REST Links
------------
-https://www.vinaysahni.com/best-practices-for-a-pragmatic-restful-api
-https://hackernoon.com/restful-api-designing-guidelines-the-best-practices-60e1d954e7c9
-https://blog.mwaysolutions.com/2014/06/05/10-best-practices-for-better-restful-api/
-https://techbeacon.com/app-dev-testing/guide-restful-api-design-35-must-reads
-https://medium.com/@schneidenbach/restful-api-best-practices-and-common-pitfalls-7a83ba3763b5
-https://www.ics.uci.edu/~fielding/pubs/dissertation/rest_arch_style.htm
-https://github.com/cloudfoundry/cc-api-v3-style-guide#pagination
 
-SWAGGER Links
-=============
-https://gist.github.com/arno-di-loreto/5a3df2250721fb154060
 
 Linux Standards related
 =============
