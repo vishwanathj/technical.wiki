@@ -16,7 +16,7 @@ https://github.com/pires/kubernetes-elasticsearch-cluster
 
 https://engineering.udacity.com/high-performance-elk-with-kubernetes-part-1-1d09f41a4ce2
 
-https://www.learnitguide.net/2019/01/install-kubernetes-cluster-using-ansible.html
+
 
 https://ahmet.im/blog/mastering-kubeconfig/
 
@@ -36,19 +36,32 @@ https://github.com/kubernetes/community/blob/master/contributors/devel/sig-archi
 
 https://medium.com/@wso2tech/configure-local-kubectl-to-access-remote-kubernetes-cluster-ee78feff2d6d
 
-https://www.digitalocean.com/community/tutorials/how-to-create-a-kubernetes-cluster-using-kubeadm-on-ubuntu-18-04
 
-https://medium.com/@salqadri/build-your-own-multi-node-kubernetes-cluster-with-monitoring-346a7e2ef6e2
 
-https://www.profiq.com/kubernetes-cluster-setup-using-virtual-machines/
+
+
+
 
 https://blog.laputa.io/kubernetes-flannel-networking-6a1cb1f8ec7c
 
-https://www.nakivo.com/blog/install-kubernetes-ubuntu/
+
 
 https://medium.com/kubernetes-tutorials/kubernetes-dns-for-services-and-pods-664804211501
 
 https://sysdig.com/blog/understanding-how-kubernetes-services-dns-work/
+
+Install
+========
+
+- https://www.nakivo.com/blog/install-kubernetes-ubuntu/
+
+- https://www.profiq.com/kubernetes-cluster-setup-using-virtual-machines/
+
+- https://medium.com/@salqadri/build-your-own-multi-node-kubernetes-cluster-with-monitoring-346a7e2ef6e2
+
+- https://www.digitalocean.com/community/tutorials/how-to-create-a-kubernetes-cluster-using-kubeadm-on-ubuntu-18-04
+
+- https://www.learnitguide.net/2019/01/install-kubernetes-cluster-using-ansible.html
 
 kubernetes sample commands:
 - kubectl get pod <pod_name> -o yaml
