@@ -64,4 +64,6 @@ Install
 - https://www.learnitguide.net/2019/01/install-kubernetes-cluster-using-ansible.html
 
 kubernetes sample commands:
+===========================
+
 - kubectl get pod <pod_name> -o yaml
