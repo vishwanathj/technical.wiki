@@ -1,6 +1,8 @@
 Deleting a branch --> https://www.git-tower.com/learn/git/faq/delete-remote-branch
 
-Keeping a fork updated --> https://thoughtbot.com/blog/keeping-a-github-fork-updated
+Keeping a fork updated --> 
+- https://thoughtbot.com/blog/keeping-a-github-fork-updated
+- https://github.com/KirstieJane/STEMMRoleModels/wiki/Syncing-your-fork-to-the-original-repository-via-the-browser
 
 Delete a commit --> https://ncona.com/2011/07/how-to-delete-a-commit-in-git-local-and-remote/
 
