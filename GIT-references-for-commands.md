@@ -15,3 +15,5 @@ http://gitreal.codeschool.com/?utm_source=github&utm_medium=codeschool_option&ut
 https://github.com/tiimgreen/github-cheat-sheet
 
 Reversing a patch ==> https://www.drupal.org/patch/reverse  ==> git apply -R path/file.patch
+
+Creating a release --> https://help.github.com/en/articles/creating-releases
