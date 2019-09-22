@@ -11,3 +11,11 @@
 - https://tomasbasham.dev/development/2017/09/13/protocol-buffers-and-optional-values.html
 
 - http://androiddevblog.com/protocol-buffers-pitfall-adding-enum-values/
+
+- https://medium.com/pantomath/how-we-use-grpc-to-build-a-client-server-system-in-go-dd20045fa1c2
+
+- https://medium.com/google-cloud/building-api-services-a-beginners-guide-7274ae4c547f
+
+- https://medium.com/google-cloud/building-apis-with-grpc-50842234aec8
+
+- https://medium.com/google-cloud/building-apis-with-grpc-continued-f53b5a5ab850
