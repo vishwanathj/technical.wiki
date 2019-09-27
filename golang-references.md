@@ -4,10 +4,18 @@
 
 - Observer Design Pattern --> https://gist.github.com/sayden/d3ab61726057b7a37963
 
-- Unit Tests --> https://medium.com/rungo/unit-testing-made-easy-in-go-25077669318
+- Unit Tests 
+   - https://medium.com/rungo/unit-testing-made-easy-in-go-25077669318
+   - https://github.com/golang/mock
+   - https://github.com/grpc/grpc-go/blob/master/Documentation/gomock-example.md
+   - https://stackoverflow.com/questions/42102496/testing-a-grpc-service
 
 - Packages --> https://medium.com/rungo/everything-you-need-to-know-about-packages-in-go-b8bac62b74cc
 
 - Align happy path to left edge --> https://medium.com/@matryer/line-of-sight-in-code-186dd7cdea88
 
 - Code Review Comments --> https://github.com/golang/go/wiki/CodeReviewComments#error-strings
+
+- https://dzone.com/articles/writing-a-microservice-in-golang-which-communicate
+
+- http://p.agnihotry.com/post/understanding_the_context_package_in_golang/
