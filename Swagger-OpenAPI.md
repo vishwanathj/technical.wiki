@@ -5,3 +5,5 @@
 - OpenAPI Spec Examples ===> https://github.com/OAI/OpenAPI-Specification/tree/master/examples/v3.0
 
 - OpenAPI Spec Enfornces ==> https://github.com/wework/speccy
+
+- Link to a solution when using ```allOf``` -> https://github.com/zalando/connexion/issues/785#issuecomment-439337368
