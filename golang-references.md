@@ -9,3 +9,5 @@
 - Packages --> https://medium.com/rungo/everything-you-need-to-know-about-packages-in-go-b8bac62b74cc
 
 - Align happy path to left edge --> https://medium.com/@matryer/line-of-sight-in-code-186dd7cdea88
+
+- Code Review Comments --> https://github.com/golang/go/wiki/CodeReviewComments#error-strings
