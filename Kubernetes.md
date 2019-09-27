@@ -67,3 +67,7 @@ kubernetes sample commands:
 ===========================
 
 - kubectl get pod <pod_name> -o yaml
+
+Joining Kubernetes community
+============================
+- https://opensource.com/article/18/2/step-step-guide-becoming-kubernetes-contributor
