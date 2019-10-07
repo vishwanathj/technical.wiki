@@ -9,3 +9,5 @@
 - A method to copy docker images --> https://stackoverflow.com/questions/23935141/how-to-copy-docker-images-from-one-host-to-another-without-using-a-repository
 
 - http://unitstep.net/blog/2015/12/21/accessing-the-host-filesystem-from-a-docker-container-on-os-x-or-windows/
+
+- Best Practice: https://docs.docker.com/develop/develop-images/dockerfile_best-practices/
