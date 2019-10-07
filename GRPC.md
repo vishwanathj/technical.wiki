@@ -21,3 +21,5 @@
 - https://medium.com/google-cloud/building-apis-with-grpc-continued-f53b5a5ab850
 
 - https://medium.com/@EdgePress/is-grpc-the-future-of-client-server-communication-b112acf9f365
+
+- https://github.com/yoheimuta/protolint <-- Protobuf Linter
