@@ -19,3 +19,5 @@
 - https://dzone.com/articles/writing-a-microservice-in-golang-which-communicate
 
 - http://p.agnihotry.com/post/understanding_the_context_package_in_golang/
+
+- https://ops.tips/blog/minimal-golang-makefile/ <--- Makefiles related
