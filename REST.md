@@ -13,3 +13,5 @@ https://www.ics.uci.edu/~fielding/pubs/dissertation/rest_arch_style.htm
 https://github.com/cloudfoundry/cc-api-v3-style-guide#pagination
 
 https://github.com/WhiteHouse/api-standards
+
+https://www.vinaysahni.com/best-practices-for-a-pragmatic-restful-api
