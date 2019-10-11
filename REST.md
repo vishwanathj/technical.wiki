@@ -12,4 +12,4 @@ https://www.ics.uci.edu/~fielding/pubs/dissertation/rest_arch_style.htm
 
 https://github.com/cloudfoundry/cc-api-v3-style-guide#pagination
 
-https://codeplanet.io/principles-good-restful-api-design/
+https://github.com/WhiteHouse/api-standards
