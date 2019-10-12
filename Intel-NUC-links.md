@@ -1,1 +1,2 @@
 - https://ubuntu.com/download/iot/intel-nuc
+- https://wireless.wiki.kernel.org/en/users/drivers/iwlwifi#firmware
