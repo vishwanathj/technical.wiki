@@ -21,3 +21,15 @@ network:
 - ```sudo netplan apply```
 
 - After a couple minutes, executing ```ip a``` will display IP address having been assigned to the wireless interface
+
+#Below is the link to create a bootable 18.04 Ubuntu on USB stick (steps on Ubuntu OS)
+- https://askubuntu.com/questions/372607/how-to-create-a-bootable-ubuntu-usb-flash-drive-from-terminal
+```
+sudo apt-get install syslinux
+sudo mkfs -t vfat -I /dev/sdX
+isohybrid /path/to/file.iso --entry 4 --type 0x1c
+dd if='/path/to/file.iso' of=/dev/sdX bs=8M
+sudo -s
+cat /path/to/file.iso > /dev/sdX
+sync
+```
