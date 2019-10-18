@@ -10,7 +10,9 @@
    - https://github.com/grpc/grpc-go/blob/master/Documentation/gomock-example.md
    - https://stackoverflow.com/questions/42102496/testing-a-grpc-service
 
-- Packages --> https://medium.com/rungo/everything-you-need-to-know-about-packages-in-go-b8bac62b74cc
+- Packages && Dependency Management:
+   - https://medium.com/rungo/everything-you-need-to-know-about-packages-in-go-b8bac62b74cc
+   - https://lucasfcosta.com/2017/02/07/Understanding-Go-Dependency-Management.html
 
 - Align happy path to left edge --> https://medium.com/@matryer/line-of-sight-in-code-186dd7cdea88
 
