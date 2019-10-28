@@ -4,7 +4,7 @@ Keeping a fork updated -->
 - https://thoughtbot.com/blog/keeping-a-github-fork-updated
 - https://github.com/KirstieJane/STEMMRoleModels/wiki/Syncing-your-fork-to-the-original-repository-via-the-browser
 
-https://blog.scottlowe.org/2015/01/27/using-fork-branch-git-workflow/
+https://blog.scottlowe.org/2015/01/27/using-fork-branch-git-workflow/ [I refer this often]
 
 Delete a commit --> https://ncona.com/2011/07/how-to-delete-a-commit-in-git-local-and-remote/
 
