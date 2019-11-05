@@ -23,3 +23,5 @@
 - https://medium.com/@EdgePress/is-grpc-the-future-of-client-server-communication-b112acf9f365
 
 - https://github.com/yoheimuta/protolint <-- Protobuf Linter
+
+- GRPC Errors handling ==> https://jbrandhorst.com/post/grpc-errors/
