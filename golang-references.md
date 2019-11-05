@@ -23,3 +23,5 @@
 - http://p.agnihotry.com/post/understanding_the_context_package_in_golang/
 
 - https://ops.tips/blog/minimal-golang-makefile/ <--- Makefiles related
+
+- https://medium.com/@sebassegros/golang-dealing-with-maligned-structs-9b77bacf4b97
