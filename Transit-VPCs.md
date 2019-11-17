@@ -1,0 +1,1 @@
+https://www.serro.com/transit-vpc-introduction-transit-vpc-inside-aws/
