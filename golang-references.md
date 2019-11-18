@@ -25,3 +25,6 @@
 - https://ops.tips/blog/minimal-golang-makefile/ <--- Makefiles related
 
 - https://medium.com/@sebassegros/golang-dealing-with-maligned-structs-9b77bacf4b97
+
+- Golang commands
+  1. ```go test -v github.com/vishwanathj/JSON-Parameterized-Data-Validator/jsondatavalidator  -run TestGetRegexMatchingListFromJSONBuff```
