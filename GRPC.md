@@ -27,3 +27,5 @@
 - GRPC Errors handling ==> https://jbrandhorst.com/post/grpc-errors/
 
 - https://dzone.com/articles/writing-a-microservice-in-golang-which-communicate
+
+- GRPC Status Codes --> https://github.com/grpc/grpc/blob/master/doc/statuscodes.md
