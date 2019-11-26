@@ -17,3 +17,5 @@ https://github.com/WhiteHouse/api-standards
 https://www.vinaysahni.com/best-practices-for-a-pragmatic-restful-api
 
 https://restfulapi.net <---
+
+https://phauer.com/2015/restful-api-design-best-practices/
