@@ -21,3 +21,5 @@ Reversing a patch ==> https://www.drupal.org/patch/reverse  ==> git apply -R pat
 Creating a release --> https://help.github.com/en/articles/creating-releases
 
 Different merges ---> https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/about-pull-request-merges
+
+Amend a commit --> https://www.burntfen.com/2015-10-30/how-to-amend-a-commit-on-a-github-pull-request
