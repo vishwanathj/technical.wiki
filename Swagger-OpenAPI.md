@@ -11,3 +11,5 @@
 - https://apisyouwonthate.com/blog/solving-openapi-and-json-schema-divergence
 
 - https://github.com/mikunn/openapi-schema-to-json-schema/blob/master/README.md
+
+- https://phil.tech/2019/09/07/update-openapi-json-schema/
