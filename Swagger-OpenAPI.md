@@ -7,3 +7,7 @@
 - OpenAPI Spec Enfornces ==> https://github.com/wework/speccy
 
 - Link to a solution when using ```allOf``` -> https://github.com/zalando/connexion/issues/785#issuecomment-439337368
+
+- https://apisyouwonthate.com/blog/solving-openapi-and-json-schema-divergence
+
+- https://github.com/mikunn/openapi-schema-to-json-schema/blob/master/README.md
