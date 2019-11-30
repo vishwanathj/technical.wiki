@@ -19,3 +19,5 @@ https://www.vinaysahni.com/best-practices-for-a-pragmatic-restful-api
 https://restfulapi.net <---
 
 https://phauer.com/2015/restful-api-design-best-practices/
+
+http://watson-developer-cloud.github.io/api-guidelines/
