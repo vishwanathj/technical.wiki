@@ -14,4 +14,6 @@
 
 - https://phil.tech/2019/09/07/update-openapi-json-schema/
 
+- http://watson-developer-cloud.github.io/api-guidelines/swagger-coding-style.html
+
 - https://github.com/getkin/kin-openapi
