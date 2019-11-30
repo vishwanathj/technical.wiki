@@ -21,3 +21,5 @@ https://restfulapi.net <---
 https://phauer.com/2015/restful-api-design-best-practices/
 
 http://watson-developer-cloud.github.io/api-guidelines/
+
+https://github.com/18f/api-standards
