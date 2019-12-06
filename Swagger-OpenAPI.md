@@ -16,4 +16,4 @@
 
 - http://watson-developer-cloud.github.io/api-guidelines/swagger-coding-style.html
 
-- https://github.com/getkin/kin-openapi
+- https://github.com/getkin/kin-openapi (Go project for handling OpenAPI files)
