@@ -22,4 +22,6 @@ Creating a release --> https://help.github.com/en/articles/creating-releases
 
 Different merges ---> https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/about-pull-request-merges
 
-Amend a commit --> https://www.burntfen.com/2015-10-30/how-to-amend-a-commit-on-a-github-pull-request
+Amend a commit --> 
+- https://www.burntfen.com/2015-10-30/how-to-amend-a-commit-on-a-github-pull-request
+- https://medium.com/@igor_marques/git-basics-adding-more-changes-to-your-last-commit-1629344cb9a8
