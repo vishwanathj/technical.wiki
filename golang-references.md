@@ -9,6 +9,7 @@
    - https://github.com/golang/mock
    - https://github.com/grpc/grpc-go/blob/master/Documentation/gomock-example.md
    - https://stackoverflow.com/questions/42102496/testing-a-grpc-service
+   - https://medium.com/@xoen/go-testing-technique-testing-json-http-requests-76d9ce0e11f
 
 - Packages && Dependency Management:
    - https://medium.com/rungo/everything-you-need-to-know-about-packages-in-go-b8bac62b74cc
