@@ -73,3 +73,6 @@ kubernetes sample commands:
 Joining Kubernetes community
 ============================
 - https://opensource.com/article/18/2/step-step-guide-becoming-kubernetes-contributor
+
+Kubernetes Certification Related:
+- https://blog.shanelee.name/2018/10/17/how-i-aced-the-certified-kubernetes-administrator-cka-exam/
