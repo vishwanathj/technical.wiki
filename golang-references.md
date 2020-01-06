@@ -32,5 +32,7 @@
 
 - https://medium.com/@sebassegros/golang-dealing-with-maligned-structs-9b77bacf4b97
 
+- https://github.com/arschles/go-in-5-minutes
+
 - Golang commands
   1. ```go test -v github.com/vishwanathj/JSON-Parameterized-Data-Validator/jsondatavalidator  -run TestGetRegexMatchingListFromJSONBuff```
