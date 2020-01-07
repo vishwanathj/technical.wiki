@@ -4,5 +4,5 @@ http://gorm.io/docs/index.html
 
 https://medium.com/@matryer/production-ready-mongodb-in-go-for-beginners-ef6717a77219
 
-https://github.com/upper/db <--- Works across a bunch of SQL and NoSQL DBs
+https://github.com/upper/db & https://upper.io/db.v3/mongo <--- Works across a bunch of SQL and NoSQL DBs
 
