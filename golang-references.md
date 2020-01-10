@@ -35,5 +35,8 @@
 
 - https://github.com/arschles/go-in-5-minutes
 
+- Passing configs in Go
+  - https://dev.to/ilyakaznacheev/a-clean-way-to-pass-configs-in-a-go-application-1g64
+
 - Golang commands
   1. ```go test -v github.com/vishwanathj/JSON-Parameterized-Data-Validator/jsondatavalidator  -run TestGetRegexMatchingListFromJSONBuff```
