@@ -10,3 +10,5 @@ https://www.mongodb.com/blog/post/mongodb-go-driver-tutorial
 
 https://github.com/mongodb/mongo-go-driver
 
+https://kubedb.com/docs/0.12.0/guides/mongodb/quickstart/quickstart/ <--- An idea for liveness and readiness probe for mongodb
+
