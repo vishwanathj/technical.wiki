@@ -38,5 +38,8 @@
 - Passing configs in Go
   - https://dev.to/ilyakaznacheev/a-clean-way-to-pass-configs-in-a-go-application-1g64
 
+- Dependency Injection
+  - https://blog.drewolson.org/dependency-injection-in-go
+
 - Golang commands
   1. ```go test -v github.com/vishwanathj/JSON-Parameterized-Data-Validator/jsondatavalidator  -run TestGetRegexMatchingListFromJSONBuff```
