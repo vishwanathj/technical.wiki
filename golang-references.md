@@ -41,6 +41,7 @@
 - Dependency Injection
   - https://blog.drewolson.org/go-dependency-injection-with-wire
   - https://blog.drewolson.org/dependency-injection-in-go
+  - https://www.alexedwards.net/blog/organising-database-access
 
 - Golang commands
   1. ```go test -v github.com/vishwanathj/JSON-Parameterized-Data-Validator/jsondatavalidator  -run TestGetRegexMatchingListFromJSONBuff```
