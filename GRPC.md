@@ -28,6 +28,8 @@
 
 - https://dzone.com/articles/writing-a-microservice-in-golang-which-communicate
 
+- https://bitbucket.org/blog/writing-a-microservice-in-golang-which-communicates-over-grpc
+
 - GRPC Status Codes --> https://github.com/grpc/grpc/blob/master/doc/statuscodes.md
 
 - convert openapi to protobuf ==> https://github.com/googleapis/gnostic
