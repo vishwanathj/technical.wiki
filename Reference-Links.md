@@ -19,6 +19,9 @@ http://www.ietf.org/edu/documents/82-RoutingBridgingSwitching-Perlman.pdf
 https://tools.ietf.org/id/draft-ietf-opsawg-service-model-explained-00.html#rfc.section.2
 http://netcert.tripod.com/ccna/internetworking/lanseg.html
 
+DPDK related
+- https://www.dpdk.org/wp-content/uploads/sites/35/2015/08/DPDK-SFSummit2015-LeveragingDPDKScaleOutNetwork.pdf
+
 
 IPTables
  http://lubos.rendek.org/remove-all-iptables-prerouting-nat-rules/
