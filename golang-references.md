@@ -43,5 +43,9 @@
   - https://blog.drewolson.org/dependency-injection-in-go
   - https://www.alexedwards.net/blog/organising-database-access
 
+- Pagination Links
+  - https://godoc.org/github.com/graze/golang-service/pagination
+  - https://www.moesif.com/blog/technical/api-design/REST-API-Design-Filtering-Sorting-and-Pagination/
+
 - Golang commands
   1. ```go test -v github.com/vishwanathj/JSON-Parameterized-Data-Validator/jsondatavalidator  -run TestGetRegexMatchingListFromJSONBuff```
