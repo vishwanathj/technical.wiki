@@ -38,6 +38,9 @@
 - Passing configs in Go
   - https://dev.to/ilyakaznacheev/a-clean-way-to-pass-configs-in-a-go-application-1g64
 
+- Tag attributes
+  - https://developpaper.com/how-golang-uses-tag-attributes-of-struct/
+
 - Dependency Injection
   - https://blog.drewolson.org/go-dependency-injection-with-wire
   - https://blog.drewolson.org/dependency-injection-in-go
