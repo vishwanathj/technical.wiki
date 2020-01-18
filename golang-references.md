@@ -50,5 +50,8 @@
   - https://godoc.org/github.com/graze/golang-service/pagination
   - https://www.moesif.com/blog/technical/api-design/REST-API-Design-Filtering-Sorting-and-Pagination/
 
+- Implementing singleton in Golang
+  - https://progolang.com/how-to-implement-singleton-pattern-in-go/
+
 - Golang commands
   1. ```go test -v github.com/vishwanathj/JSON-Parameterized-Data-Validator/jsondatavalidator  -run TestGetRegexMatchingListFromJSONBuff```
