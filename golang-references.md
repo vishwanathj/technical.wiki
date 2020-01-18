@@ -53,5 +53,8 @@
 - Implementing singleton in Golang
   - https://progolang.com/how-to-implement-singleton-pattern-in-go/
 
+- Init functions in golang
+  - https://tutorialedge.net/golang/the-go-init-function/
+
 - Golang commands
   1. ```go test -v github.com/vishwanathj/JSON-Parameterized-Data-Validator/jsondatavalidator  -run TestGetRegexMatchingListFromJSONBuff```
