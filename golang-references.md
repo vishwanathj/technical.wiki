@@ -17,6 +17,9 @@
    - https://blog.codecentric.de/2019/07/gomock-vs-testify/
    - https://lanre.wtf/blog/2017/07/06/mocking-go/
 
+Integration Tests:
+   - https://www.ardanlabs.com/blog/2019/10/integration-testing-in-go-set-up-and-writing-tests.html
+
 - Packages && Dependency Management:
    - https://medium.com/rungo/everything-you-need-to-know-about-packages-in-go-b8bac62b74cc
    - https://lucasfcosta.com/2017/02/07/Understanding-Go-Dependency-Management.html
