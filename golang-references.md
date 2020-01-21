@@ -23,6 +23,7 @@
 
 - Error handling
    - https://blog.questionable.services/article/http-handler-error-handling-revisited/
+   - https://blog.charmes.net/post/http-error-management-go/
 
 - Packages && Dependency Management:
    - https://medium.com/rungo/everything-you-need-to-know-about-packages-in-go-b8bac62b74cc
