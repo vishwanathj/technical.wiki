@@ -21,6 +21,9 @@
    - https://www.ardanlabs.com/blog/2019/10/integration-testing-in-go-set-up-and-writing-tests.html
    - https://semaphoreci.com/community/tutorials/how-to-perform-integration-testing-on-go-applications-with-docker
 
+- Error handling
+   - https://blog.questionable.services/article/http-handler-error-handling-revisited/
+
 - Packages && Dependency Management:
    - https://medium.com/rungo/everything-you-need-to-know-about-packages-in-go-b8bac62b74cc
    - https://lucasfcosta.com/2017/02/07/Understanding-Go-Dependency-Management.html
