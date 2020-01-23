@@ -22,4 +22,5 @@ https://softwareengineering.stackexchange.com/questions/372795/in-microservice-i
 
 https://pusher.com/tutorials/microservice-problems-channels
 
+https://www.sdxcentral.com/cloud-native/definitions/what-is-cloud-native-definition/
 
