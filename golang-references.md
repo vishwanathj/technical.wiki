@@ -16,6 +16,7 @@
    - https://tutorialedge.net/golang/improving-your-tests-with-testify-go/#a-mocking-example
    - https://blog.codecentric.de/2019/07/gomock-vs-testify/
    - https://lanre.wtf/blog/2017/07/06/mocking-go/
+   - https://blog.learngoprogramming.com/how-to-mock-in-your-go-golang-tests-b9eee7d7c266
 
 - Integration Tests:
    - https://www.ardanlabs.com/blog/2019/10/integration-testing-in-go-set-up-and-writing-tests.html
