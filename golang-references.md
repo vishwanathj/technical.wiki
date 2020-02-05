@@ -20,6 +20,7 @@
 - Integration Tests:
    - https://www.ardanlabs.com/blog/2019/10/integration-testing-in-go-set-up-and-writing-tests.html
    - https://semaphoreci.com/community/tutorials/how-to-perform-integration-testing-on-go-applications-with-docker
+   - https://medium.com/@victorsteven/understanding-unit-and-integrationtesting-in-golang-ba60becb778d
 
 - Error handling
    - https://blog.questionable.services/article/http-handler-error-handling-revisited/
