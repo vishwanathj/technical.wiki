@@ -34,6 +34,8 @@
 
 - GRPC Status Codes --> https://github.com/grpc/grpc/blob/master/doc/statuscodes.md
 
+- https://blog.lelonek.me/a-brief-introduction-to-grpc-in-go-e66e596fe244
+
 - convert openapi to protobuf ==> https://github.com/googleapis/gnostic
 
 - Testing
