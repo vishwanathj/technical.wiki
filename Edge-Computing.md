@@ -1,0 +1,1 @@
+- https://github.com/lf-edge/glossary/blob/master/PDFs/OpenGlossaryofEdgeComputing_2019_v2.0.pdf
