@@ -1,3 +1,7 @@
+CircleCI
+- https://gist.github.com/y0ssar1an/d33f175ce56f4e79062dad801889dc06 (sample config file)
+
+Travis-CI
 - https://travis-ci.org/getting_started
 
 - https://github.com/dwyl/learn-travis
