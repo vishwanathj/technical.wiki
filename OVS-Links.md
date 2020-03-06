@@ -17,3 +17,7 @@ http://networkstatic.net/openflow-openvswitch-lab/
 http://archive.openflow.org/documents/openflow-wp-latest.pdf
 
 https://blog.russellbryant.net/2016/11/11/ovn-logical-flows-and-ovn-trace/ - Great example of tracing flows
+
+https://devinpractice.com/2016/10/18/open-vswitch-introduction-part-1/
+
+http://www.openvswitch.org//support/dist-docs/ovn-architecture.7.html
