@@ -20,4 +20,6 @@ https://blog.russellbryant.net/2016/11/11/ovn-logical-flows-and-ovn-trace/ - Gre
 
 https://devinpractice.com/2016/10/18/open-vswitch-introduction-part-1/
 
+https://devinpractice.com/2016/11/30/openflow-introduction/
+
 http://www.openvswitch.org//support/dist-docs/ovn-architecture.7.html
