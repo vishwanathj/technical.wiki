@@ -28,4 +28,6 @@ http://www.openvswitch.org//support/dist-docs/ovn-architecture.7.html
 
 https://blog.russellbryant.net/2016/09/29/ovs-2-6-and-the-first-release-of-ovn/
 
+https://blog.russellbryant.net/2016/11/11/ovn-logical-flows-and-ovn-trace/
+
 http://networkheresy.com/ovn-bringing-native-virtual-networking-to-ovs/
