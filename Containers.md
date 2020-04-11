@@ -12,6 +12,18 @@
 
 - Best Practice: https://docs.docker.com/develop/develop-images/dockerfile_best-practices/
 
+- Docker in Docker --> https://jpetazzo.github.io/2015/09/03/do-not-use-docker-in-docker-for-ci/
+
+- http://www.ruthealee.co.uk/containers/2019/04/24/containers-namespaces.html
+
+- https://www.ruthealee.co.uk/containers/2019/05/09/containers-cgroups.html
+
+- https://medium.com/@teddyking/linux-namespaces-850489d3ccf
+
+- https://medium.com/kokster/mount-volumes-into-a-running-container-65a967bee3b5
+
+- https://sreeninet.wordpress.com/2016/12/23/docker-in-docker-and-play-with-docker/
+
 - https://thenewstack.io/container-networking-breakdown-explanation-analysis/
 
 - https://thenewstack.io/container-networking-landscape-cni-coreos-cnm-docker/
