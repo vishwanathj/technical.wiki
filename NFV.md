@@ -1,0 +1,1 @@
+- https://osm.etsi.org/docs/vnf-onboarding-guidelines/02-day0.html
