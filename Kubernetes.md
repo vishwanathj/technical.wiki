@@ -76,3 +76,8 @@ Joining Kubernetes community
 
 Kubernetes Certification Related:
 - https://blog.shanelee.name/2018/10/17/how-i-aced-the-certified-kubernetes-administrator-cka-exam/
+
+Kubernetes Networking
+====================
+- https://sookocheff.com/post/kubernetes/understanding-kubernetes-networking-model/
+- https://media.bitpipe.com/io_14x/io_148407/item_1988965/Rancher_Diving%20Deep%20Into%20Kubernetes%20Networking.pdf
