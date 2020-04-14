@@ -3,3 +3,6 @@ IPv4 related
 
 IPv6 related
 - http://www.steves-internet-guide.com/ipv6-guide/
+
+Virtual Networking
+- https://developers.redhat.com/blog/2018/10/22/introduction-to-linux-interfaces-for-virtual-networking/
