@@ -25,3 +25,5 @@ Different merges ---> https://help.github.com/en/github/collaborating-with-issue
 Amend a commit --> 
 - https://www.burntfen.com/2015-10-30/how-to-amend-a-commit-on-a-github-pull-request
 - https://medium.com/@igor_marques/git-basics-adding-more-changes-to-your-last-commit-1629344cb9a8
+
+[How to fix git always asking for user credentials](https://www.freecodecamp.org/news/how-to-fix-git-always-asking-for-user-credentials/)
