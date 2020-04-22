@@ -27,4 +27,7 @@ Amend a commit -->
 - https://medium.com/@igor_marques/git-basics-adding-more-changes-to-your-last-commit-1629344cb9a8
 - https://www.educative.io/edpresso/how-to-change-a-git-commit-message-after-a-push
 
+Squash Commits-->
+- https://stackoverflow.com/questions/5667884/how-to-squash-commits-in-git-after-they-have-been-pushed
+
 [How to fix git always asking for user credentials](https://www.freecodecamp.org/news/how-to-fix-git-always-asking-for-user-credentials/)
