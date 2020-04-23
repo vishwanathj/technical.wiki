@@ -30,4 +30,7 @@ Amend a commit -->
 Squash Commits-->
 - https://stackoverflow.com/questions/5667884/how-to-squash-commits-in-git-after-they-have-been-pushed
 
+Signing Commits -->
+- https://help.github.com/en/github/authenticating-to-github/signing-commits
+
 [How to fix git always asking for user credentials](https://www.freecodecamp.org/news/how-to-fix-git-always-asking-for-user-credentials/)
