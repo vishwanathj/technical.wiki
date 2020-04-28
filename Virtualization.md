@@ -1,2 +1,3 @@
 - https://www.cs.cmu.edu/~412/lectures/Virtio_2015-10-14.pdf
 - https://developer.ibm.com/technologies/linux/articles/l-virtio/
+- https://lettieri.iet.unipi.it/virtualization/2015/io-paravirtualization-tour.pdf
