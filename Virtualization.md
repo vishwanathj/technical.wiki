@@ -2,3 +2,4 @@
 - https://developer.ibm.com/technologies/linux/articles/l-virtio/
 - https://lettieri.iet.unipi.it/virtualization/2015/io-paravirtualization-tour.pdf
 - http://docs.oasis-open.org/virtio/virtio/v1.0/virtio-v1.0.pdf
+- https://software.intel.com/en-us/articles/configuration-and-performance-of-vhost-virtio-in-data-plane-development-kit-dpdk
