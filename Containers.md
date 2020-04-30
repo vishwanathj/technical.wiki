@@ -27,3 +27,5 @@
 - https://thenewstack.io/container-networking-breakdown-explanation-analysis/
 
 - https://thenewstack.io/container-networking-landscape-cni-coreos-cnm-docker/
+
+- Docker run as root user --> https://blog.koley.in/2018/root-user-in-docker-container
