@@ -30,6 +30,12 @@ Amend a commit -->
 Squash Commits-->
 - https://stackoverflow.com/questions/5667884/how-to-squash-commits-in-git-after-they-have-been-pushed
 
+e.g;
+
+`git rebase -i origin/master~4 master`
+
+`git push origin +master`
+
 Signing Commits -->
 - https://help.github.com/en/github/authenticating-to-github/signing-commits
 
