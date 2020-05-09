@@ -19,6 +19,7 @@
    - https://blog.learngoprogramming.com/how-to-mock-in-your-go-golang-tests-b9eee7d7c266
    - https://medium.com/better-programming/unit-testing-code-using-the-mongo-go-driver-in-golang-7166d1aa72c0 (using mock for UT)
    - https://www.reddit.com/r/golang/comments/c0pav8/unit_testing_code_with_mutexes/
+   - https://techblog.fexcofts.com/2019/09/23/go-and-test-mocking/ (using mocks and interfaces)
 
 - Integration Tests:
    - https://www.ardanlabs.com/blog/2019/10/integration-testing-in-go-set-up-and-writing-tests.html
