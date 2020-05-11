@@ -81,3 +81,4 @@
 
 - Building on different platforms
   - https://www.digitalocean.com/community/tutorials/how-to-build-go-executables-for-multiple-platforms-on-ubuntu-16-04
+  - https://binx.io/blog/2018/11/25/go-cross-compilation/
