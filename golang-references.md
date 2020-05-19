@@ -82,3 +82,10 @@
 - Building on different platforms
   - https://www.digitalocean.com/community/tutorials/how-to-build-go-executables-for-multiple-platforms-on-ubuntu-16-04
   - https://binx.io/blog/2018/11/25/go-cross-compilation/
+
+Delve Debugging
+- https://www.melvinvivas.com/debugging-go-applications-using-delve/
+- https://github.com/derekparker/delve/blob/master/Documentation/usage/dlv_test.md
+- https://github.com/go-delve/delve/blob/master/Documentation/installation/linux/install.md
+- https://github.com/grantseltzer/switchers-blog-example
+- https://www.grant.pizza/blog/test-build-modes/
