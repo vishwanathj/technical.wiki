@@ -40,3 +40,6 @@ Signing Commits -->
 - https://help.github.com/en/github/authenticating-to-github/signing-commits
 
 [How to fix git always asking for user credentials](https://www.freecodecamp.org/news/how-to-fix-git-always-asking-for-user-credentials/)
+
+Forcing a CI recheck hack -->
+- `git commit --amend`  followed by `:wq!`  without making any changes; next, issue for e.g; `git push --force origin branchname`
