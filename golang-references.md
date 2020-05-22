@@ -22,6 +22,8 @@
    - https://techblog.fexcofts.com/2019/09/23/go-and-test-mocking/ (using mocks and interfaces)
    - https://segment.com/blog/5-advanced-testing-techniques-in-go/
    - https://medium.com/@robiplus/golang-trick-export-for-test-aa16cbd7b8cd
+   - https://www.philosophicalhacker.com/post/testing-package-implmentation-details-from-the-outside/
+   - https://lanre.wtf/blog/2017/05/17/on-package-naming-for-tests/
 
 - Integration Tests:
    - https://www.ardanlabs.com/blog/2019/10/integration-testing-in-go-set-up-and-writing-tests.html
