@@ -34,6 +34,10 @@ Rebase branches:
 - https://www.viget.com/articles/how-to-fix-your-git-branches-after-a-rebase/
 - https://lukemerrett.com/removing-mistakes-with-rebase/
 - https://opensource.com/article/18/6/git-reset-revert-rebase-commands
+- http://gitforteams.com/resources/rebasing.html
+- https://www.digitalocean.com/community/tutorials/how-to-rebase-and-update-a-pull-request
+- https://git-scm.com/book/en/v2/Git-Branching-Rebasing
+- https://blog.algolia.com/master-git-rebase/
 
 Squash Commits-->
 - https://stackoverflow.com/questions/5667884/how-to-squash-commits-in-git-after-they-have-been-pushed
