@@ -29,6 +29,11 @@ Amend a commit -->
 
 Rebase branches:
 - https://www.viget.com/articles/how-to-fix-your-git-branches-after-a-rebase/
+- https://thoughtbot.com/blog/git-interactive-rebase-squash-amend-rewriting-history
+- https://dev.to/maxwell_dev/the-git-rebase-introduction-i-wish-id-had
+- https://www.viget.com/articles/how-to-fix-your-git-branches-after-a-rebase/
+- https://lukemerrett.com/removing-mistakes-with-rebase/
+- https://opensource.com/article/18/6/git-reset-revert-rebase-commands
 
 Squash Commits-->
 - https://stackoverflow.com/questions/5667884/how-to-squash-commits-in-git-after-they-have-been-pushed
