@@ -81,3 +81,10 @@ Kubernetes Networking
 ====================
 - https://sookocheff.com/post/kubernetes/understanding-kubernetes-networking-model/
 - https://media.bitpipe.com/io_14x/io_148407/item_1988965/Rancher_Diving%20Deep%20Into%20Kubernetes%20Networking.pdf
+
+Kubernetes Controller
+=====================
+- https://medium.com/speechmatics/how-to-write-kubernetes-custom-controllers-in-go-8014c4a04235
+- https://github.com/kubernetes/sample-controller
+- https://engineering.bitnami.com/articles/a-deep-dive-into-kubernetes-controllers.html
+- https://github.com/kubernetes/sample-apiserver
