@@ -27,6 +27,9 @@ Amend a commit -->
 - https://medium.com/@igor_marques/git-basics-adding-more-changes-to-your-last-commit-1629344cb9a8
 - https://www.educative.io/edpresso/how-to-change-a-git-commit-message-after-a-push
 
+Rebase branches:
+- https://www.viget.com/articles/how-to-fix-your-git-branches-after-a-rebase/
+
 Squash Commits-->
 - https://stackoverflow.com/questions/5667884/how-to-squash-commits-in-git-after-they-have-been-pushed
 
