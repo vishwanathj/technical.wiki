@@ -55,3 +55,6 @@ Signing Commits -->
 
 Forcing a CI recheck hack -->
 - `git commit --amend`  followed by `:wq!`  without making any changes; next, issue for e.g; `git push --force origin branchname`
+
+Undoing, fixing, or removing commits in git
+- https://sethrobertson.github.io/GitFixUm/fixup.html
