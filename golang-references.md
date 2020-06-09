@@ -30,6 +30,10 @@
    - https://semaphoreci.com/community/tutorials/how-to-perform-integration-testing-on-go-applications-with-docker
    - https://medium.com/@victorsteven/understanding-unit-and-integrationtesting-in-golang-ba60becb778d
 
+- Channel testing
+  - https://www.sidorenko.io/post/2019/01/testing-of-functions-with-channels-in-go/
+  - https://www.jernejsila.com/2016/07/19/testing-concurrent-code-golang/
+
 - Error handling
    - https://blog.questionable.services/article/http-handler-error-handling-revisited/
    - https://blog.charmes.net/post/http-error-management-go/
