@@ -24,6 +24,7 @@
    - https://medium.com/@robiplus/golang-trick-export-for-test-aa16cbd7b8cd
    - https://www.philosophicalhacker.com/post/testing-package-implmentation-details-from-the-outside/
    - https://lanre.wtf/blog/2017/05/17/on-package-naming-for-tests/
+   - Testing Channels ==> https://groups.google.com/forum/#!topic/golang-nuts/pFYqdGwdT7o
 
 - Integration Tests:
    - https://www.ardanlabs.com/blog/2019/10/integration-testing-in-go-set-up-and-writing-tests.html
