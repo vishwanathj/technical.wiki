@@ -31,6 +31,9 @@
    - https://semaphoreci.com/community/tutorials/how-to-perform-integration-testing-on-go-applications-with-docker
    - https://medium.com/@victorsteven/understanding-unit-and-integrationtesting-in-golang-ba60becb778d
 
+- BDD tests
+  - https://lanre.wtf/blog/2017/06/23/expressive-testing-go/
+
 - Channel testing
   - https://www.sidorenko.io/post/2019/01/testing-of-functions-with-channels-in-go/
   - https://www.jernejsila.com/2016/07/19/testing-concurrent-code-golang/
