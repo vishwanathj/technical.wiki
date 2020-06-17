@@ -33,3 +33,5 @@ https://blog.russellbryant.net/2016/11/11/ovn-logical-flows-and-ovn-trace/
 http://networkheresy.com/ovn-bringing-native-virtual-networking-to-ovs/
 
 https://developers.redhat.com/blog/2019/01/02/performance-improvements-in-ovn-past-and-future/
+
+http://arthurchiao.art/blog/ovs-deep-dive-1-vswitchd/
