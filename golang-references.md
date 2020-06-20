@@ -102,3 +102,6 @@ Delve Debugging
 - https://github.com/go-delve/delve/blob/master/Documentation/installation/linux/install.md
 - https://github.com/grantseltzer/switchers-blog-example
 - https://www.grant.pizza/blog/test-build-modes/
+
+Race Detection
+ - https://krakensystems.co/blog/2019/golang-race-detection
