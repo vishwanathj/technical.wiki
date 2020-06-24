@@ -39,6 +39,9 @@ Rebase branches:
 - https://git-scm.com/book/en/v2/Git-Branching-Rebasing
 - https://blog.algolia.com/master-git-rebase/
 
+Rebase Pull Request:
+- https://github.com/edx/edx-platform/wiki/How-to-Rebase-a-Pull-Request
+
 Squash Commits-->
 - https://stackoverflow.com/questions/5667884/how-to-squash-commits-in-git-after-they-have-been-pushed
 
