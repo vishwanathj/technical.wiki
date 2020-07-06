@@ -37,3 +37,5 @@ https://developers.redhat.com/blog/2019/01/02/performance-improvements-in-ovn-pa
 http://arthurchiao.art/blog/ovs-deep-dive-1-vswitchd/
 
 https://nsrc.org/workshops/2014/nznog-sdn/raw-attachment/wiki/Agenda/OpenVSwitch.pdf
+
+http://www.openvswitch.org//support/dist-docs-2.5/FAQ.md.txt
