@@ -71,3 +71,6 @@ Undoing, fixing, or removing commits in git
 
 Git Interactive learning
 - https://learngitbranching.js.org
+
+Create a branch from another user's pull request
+- https://odoo-development.readthedocs.io/en/latest/git/checkout-pr.html
