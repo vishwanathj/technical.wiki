@@ -45,7 +45,8 @@ Rebase Pull Request:
 Remove merges from a Pull Request and squash commits:
 - https://stackoverflow.com/questions/2389361/undo-a-git-merge-that-hasnt-been-pushed-yet (refer the solution that simply executes `git reset --merge ORIG_HEAD`)
   - `git reset --merge ORIG_HEAD`
-  - git push origin +<branch_name>
+  - `git commit --amend`
+  - `git push origin +<branch_name>`
 
 
 Squash Commits-->
