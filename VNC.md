@@ -1,0 +1,1 @@
+- https://linuxhint.com/vnc_server_centos8/
