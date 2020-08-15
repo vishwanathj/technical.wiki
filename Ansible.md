@@ -10,6 +10,8 @@ ansible-playbook docker_ubuntu.yaml -i 192.168.86.50, -u ubuntu -k --extra-vars 
 
 ### Links
 
+https://oznetnerd.com/2016/11/27/ansible-playbook-structure/
+
 http://jensd.be/587/linux/tips-tricks-for-ansible
 
 https://www.ansible.com/blog/how-i-switched-from-docker-compose-to-pure-ansible
