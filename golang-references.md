@@ -26,6 +26,7 @@
    - https://lanre.wtf/blog/2017/05/17/on-package-naming-for-tests/
    - Testing Channels ==> https://groups.google.com/forum/#!topic/golang-nuts/pFYqdGwdT7o
    - Tests cover percentage ==> https://golangcode.com/how-to-run-go-tests-with-coverage-percentage/
+   - https://lucasfcosta.com/2017/01/11/Getting-Started-With-Testing-in-Go.html
 
 - Integration Tests:
    - https://www.ardanlabs.com/blog/2019/10/integration-testing-in-go-set-up-and-writing-tests.html
