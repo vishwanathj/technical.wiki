@@ -43,6 +43,9 @@
   - https://www.sidorenko.io/post/2019/01/testing-of-functions-with-channels-in-go/
   - https://www.jernejsila.com/2016/07/19/testing-concurrent-code-golang/
 
+- Testing link related to unit, integration and concurrent code
+  - https://rollout.io/blog/testing-in-go/
+
 - Error handling
    - https://blog.questionable.services/article/http-handler-error-handling-revisited/
    - https://blog.charmes.net/post/http-error-management-go/
