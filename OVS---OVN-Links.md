@@ -40,6 +40,10 @@ https://nsrc.org/workshops/2014/nznog-sdn/raw-attachment/wiki/Agenda/OpenVSwitch
 
 http://www.openvswitch.org//support/dist-docs-2.5/FAQ.md.txt
 
+go-openvswitch
+=============
+- https://github.com/digitalocean/go-openvswitch
+
 OVN
 ===
 - https://github.com/alauda/kube-ovn
