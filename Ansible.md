@@ -37,3 +37,6 @@ https://www.digitalocean.com/community/tutorials/how-to-create-a-kubernetes-clus
 https://andrewaadland.me/2018/10/14/using-ansible-to-install-docker-ce-on-ubuntu-18-04/
 https://www.serverlab.ca/tutorials/containers/kubernetes/deploying-kubernetes-ubuntu-18-04/
 https://gitlab.com/chicken231/ubuntu-kubernetes-ansible/tree/master
+
+### Third party github ansible repos clone and used
+- https://github.com/ontic/ansible-role-ntp
