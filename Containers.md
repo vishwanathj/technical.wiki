@@ -33,6 +33,8 @@
 - Command to get into docker bash if entrypoint is preset
 ```docker run -it --entrypoint /bin/bash <image>```
 
+- https://jvns.ca/blog/2016/10/10/what-even-is-a-container/ 
+
 
 Docker networking
 =================
