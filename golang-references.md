@@ -27,6 +27,7 @@
    - Testing Channels ==> https://groups.google.com/forum/#!topic/golang-nuts/pFYqdGwdT7o
    - Tests cover percentage ==> https://golangcode.com/how-to-run-go-tests-with-coverage-percentage/
    - https://lucasfcosta.com/2017/01/11/Getting-Started-With-Testing-in-Go.html
+   - https://medium.com/@matryer/5-simple-tips-and-tricks-for-writing-unit-tests-in-golang-619653f90742#03db
 
 - Integration Tests:
    - https://www.ardanlabs.com/blog/2019/10/integration-testing-in-go-set-up-and-writing-tests.html
