@@ -38,5 +38,9 @@ https://andrewaadland.me/2018/10/14/using-ansible-to-install-docker-ce-on-ubuntu
 https://www.serverlab.ca/tutorials/containers/kubernetes/deploying-kubernetes-ubuntu-18-04/
 https://gitlab.com/chicken231/ubuntu-kubernetes-ansible/tree/master
 
+### Ansible examples
+
+https://github.com/ansible/ansible-examples
+
 ### Third party github ansible repos clone and used
 - https://github.com/ontic/ansible-role-ntp
