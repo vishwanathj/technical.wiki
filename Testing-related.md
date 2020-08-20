@@ -6,3 +6,5 @@
 
 - A great article reference on what is NOT UT --> https://deployeveryday.com/2019/10/08/golang-auth-mock.html
 ![](https://deployeveryday.com/img/unit_test_tweet.png)
+
+- https://testguild.com/unit-tdd-and-bdd-testing-whats-the-difference/
