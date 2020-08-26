@@ -7,3 +7,7 @@
 - [VIRTIO and VHOST_NET](https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/7/html/virtualization_tuning_and_optimization_guide/sect-virtualization_tuning_optimization_guide-networking-virtio_and_vhostnet)
 - https://doc.dpdk.org/guides-1.8/sample_app_ug/vhost.html
 - [Intel Study comparing SR-IOV and DPDK](https://www.intel.com/content/dam/www/public/us/en/documents/technology-briefs/sr-iov-nfv-tech-brief.pdf)
+
+### RHEL/Centos related
+
+- https://linuxconfig.org/configure-default-kvm-virtual-storage-on-redhat-linux
