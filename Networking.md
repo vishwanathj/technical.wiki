@@ -9,3 +9,4 @@ Virtual Networking
 
 Firewalld:
 - https://www.digitalocean.com/community/tutorials/how-to-set-up-a-firewall-using-firewalld-on-centos-7
+- https://medium.com/@Alibaba_Cloud/managing-your-firewall-on-centos-7-with-firewalld-b33e6b743afe
