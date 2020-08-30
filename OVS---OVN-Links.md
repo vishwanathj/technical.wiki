@@ -48,3 +48,4 @@ OVN
 ===
 - https://github.com/alauda/kube-ovn
 - https://hustcat.github.io/ovn-gateway-practice/
+- http://dani.foroselectronica.es/multinode-ovn-setup-509/
