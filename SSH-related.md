@@ -1,0 +1,1 @@
+- https://askubuntu.com/questions/311447/how-do-i-ssh-to-machine-a-via-b-in-one-command
