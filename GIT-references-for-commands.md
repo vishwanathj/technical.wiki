@@ -75,3 +75,9 @@ Git Interactive learning
 
 Create a branch from another user's pull request
 - https://odoo-development.readthedocs.io/en/latest/git/checkout-pr.html
+
+2FA Authentication in Github and using https
+- https://stackoverflow.com/questions/6565357/git-push-requires-username-and-password
+```
+Visit the Settings -> Developer Settings -> Personal Access Tokens page in GitHub (https://github.com/settings/tokens/new), and generate a new Token with all Repo permissions:
+```
