@@ -5,3 +5,8 @@
 Fedora
 ======
 - [Install Fedora GUI](https://www.server-world.info/en/note?os=Fedora_31&p=desktop&f=1)
+
+Linux Namespaces
+=================
+- https://man7.org/linux/man-pages/man7/namespaces.7.html
+- https://blogs.igalia.com/dpino/2016/04/10/network-namespaces/
