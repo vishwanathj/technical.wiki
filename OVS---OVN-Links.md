@@ -50,3 +50,4 @@ OVN
 - https://hustcat.github.io/ovn-gateway-practice/
 - http://dani.foroselectronica.es/multinode-ovn-setup-509/
 - http://www.openvswitch.org//support/boston2017/1150-ovn-gateways-ipv6.pdf
+- https://github.com/alauda/kube-ovn [alternative to ovn-kubernetes?]
