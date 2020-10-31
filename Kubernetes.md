@@ -69,6 +69,13 @@ Install
 
 - https://medium.com/@anthonyganga/getting-started-with-helm-tiller-in-kubernetes-part-one-3250aa99c6ac
 
+- Vagrant Install links
+
+### https://github.com/LocusInnovations/k8s-vagrant-virtualbox
+
+### https://gist.github.com/danielepolencic/ef4ddb763fd9a18bf2f1eaaa2e337544
+
+
 kubernetes sample commands:
 ===========================
 
