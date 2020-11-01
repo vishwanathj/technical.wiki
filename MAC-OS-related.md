@@ -13,3 +13,5 @@ https://github.com/mislav/dotfiles/blob/d2af5900fce38238d1202aa43e7332b20add6205
 https://github.com/tmux-plugins/tmux-resurrect
 
 https://github.com/tmux-plugins/tmux-continuum
+
+https://github.com/tmux-plugins/tmux-continuum/blob/master/docs/automatic_start.md
