@@ -11,3 +11,5 @@ https://medium.com/@jeongwhanchoi/install-tmux-on-osx-and-basics-commands-for-be
 https://github.com/mislav/dotfiles/blob/d2af5900fce38238d1202aa43e7332b20add6205/bin/tmux-session
 
 https://github.com/tmux-plugins/tmux-resurrect
+
+https://github.com/tmux-plugins/tmux-continuum
