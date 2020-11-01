@@ -4,4 +4,8 @@ https://osxdaily.com/2015/12/15/reset-bluetooth-hardware-module-mac-osx/
 
 https://intellij-support.jetbrains.com/hc/en-us/community/posts/360000057630-Unable-to-set-GOPATH
 
+# tux
+
 https://medium.com/@jeongwhanchoi/install-tmux-on-osx-and-basics-commands-for-beginners-be22520fd95e
+
+https://github.com/mislav/dotfiles/blob/d2af5900fce38238d1202aa43e7332b20add6205/bin/tmux-session
