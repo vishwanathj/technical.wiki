@@ -15,3 +15,5 @@ https://github.com/tmux-plugins/tmux-resurrect
 https://github.com/tmux-plugins/tmux-continuum
 
 https://github.com/tmux-plugins/tmux-continuum/blob/master/docs/automatic_start.md
+
+https://jdhao.github.io/2019/01/17/tmux_plugin_management/
