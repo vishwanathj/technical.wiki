@@ -90,6 +90,17 @@ Kubernetes Certification Related:
 - https://blog.shanelee.name/2018/10/17/how-i-aced-the-certified-kubernetes-administrator-cka-exam/
 - [CKA Twitter link](https://bit.ly/31cFMKM)
 - https://medium.com/bb-tutorials-and-thoughts/practice-enough-with-these-questions-for-the-ckad-exam-2f42d1228552
+- https://github.com/walidshaari/Kubernetes-Certified-Administrator
+- https://prabhatsharma.in/blog/cka-practice-test-1/
+- https://prabhatsharma.in/blog/cka-practice-test-2/
+- https://medium.com/faun/preparation-and-resources-for-cka-exam-ca868fc678c9
+- https://medium.com/@sensri108/practice-examples-dumps-tips-for-cka-ckad-certified-kubernetes-administrator-exam-by-cncf-4826233ccc27
+- https://github.com/kelseyhightower/kubernetes-the-hard-way
+
+
+- https://medium.com/bb-tutorials-and-thoughts/practice-enough-with-these-questions-for-the-ckad-exam-2f42d1228552
+- https://github.com/dgkanatsios/CKAD-exercises
+
 
 Kubernetes Networking
 ====================
