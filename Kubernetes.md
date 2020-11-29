@@ -94,6 +94,7 @@ Kubernetes Certification Related:
 - https://prabhatsharma.in/blog/cka-practice-test-1/
 - https://prabhatsharma.in/blog/cka-practice-test-2/
 - https://vocon-it.com/2019/07/19/certified-kubernetes-administrator-labs-1-the-challenge/
+- https://gist.github.com/texasdave2/8f4ce19a467180b6e3a02d7be0c765e7
 - https://medium.com/faun/preparation-and-resources-for-cka-exam-ca868fc678c9
 - https://medium.com/@sensri108/practice-examples-dumps-tips-for-cka-ckad-certified-kubernetes-administrator-exam-by-cncf-4826233ccc27
 - https://github.com/kelseyhightower/kubernetes-the-hard-way
