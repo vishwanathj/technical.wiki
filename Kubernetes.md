@@ -103,6 +103,7 @@ Kubernetes Certification Related:
 
 - https://medium.com/bb-tutorials-and-thoughts/practice-enough-with-these-questions-for-the-ckad-exam-2f42d1228552
 - https://github.com/dgkanatsios/CKAD-exercises
+- https://levelup.gitconnected.com/kubernetes-cka-example-questions-practical-challenge-86318d85b4d 
 
 
 Kubernetes Networking
