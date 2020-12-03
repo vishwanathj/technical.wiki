@@ -98,6 +98,7 @@ Kubernetes Certification Related:
 - https://medium.com/faun/preparation-and-resources-for-cka-exam-ca868fc678c9
 - https://medium.com/@sensri108/practice-examples-dumps-tips-for-cka-ckad-certified-kubernetes-administrator-exam-by-cncf-4826233ccc27
 - https://github.com/kelseyhightower/kubernetes-the-hard-way
+- https://medium.com/faun/kubernetes-cka-hands-on-challenge-7-rbac-ac1cf1684dd5
 
 
 - https://medium.com/bb-tutorials-and-thoughts/practice-enough-with-these-questions-for-the-ckad-exam-2f42d1228552
