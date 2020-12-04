@@ -99,11 +99,12 @@ Kubernetes Certification Related:
 - https://medium.com/@sensri108/practice-examples-dumps-tips-for-cka-ckad-certified-kubernetes-administrator-exam-by-cncf-4826233ccc27
 - https://github.com/kelseyhightower/kubernetes-the-hard-way
 - https://medium.com/faun/kubernetes-cka-hands-on-challenge-7-rbac-ac1cf1684dd5
+- https://levelup.gitconnected.com/kubernetes-cka-example-questions-practical-challenge-86318d85b4d -> CKA
 
 
 - https://medium.com/bb-tutorials-and-thoughts/practice-enough-with-these-questions-for-the-ckad-exam-2f42d1228552
 - https://github.com/dgkanatsios/CKAD-exercises
-- https://levelup.gitconnected.com/kubernetes-cka-example-questions-practical-challenge-86318d85b4d 
+- https://codeburst.io/kubernetes-ckad-weekly-challenges-overview-and-tips-7282b36a2681 -> CKAD
 
 
 Kubernetes Networking
