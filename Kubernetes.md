@@ -100,6 +100,7 @@ Kubernetes Certification Related:
 - https://github.com/kelseyhightower/kubernetes-the-hard-way
 - https://medium.com/faun/kubernetes-cka-hands-on-challenge-7-rbac-ac1cf1684dd5
 - https://levelup.gitconnected.com/kubernetes-cka-example-questions-practical-challenge-86318d85b4d -> CKA
+- https://kubernetes-tutorial.schoolofdevops.com/
 
 
 - https://medium.com/bb-tutorials-and-thoughts/practice-enough-with-these-questions-for-the-ckad-exam-2f42d1228552
