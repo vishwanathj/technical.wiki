@@ -115,3 +115,6 @@ Delve Debugging
 Race Detection
  - https://krakensystems.co/blog/2019/golang-race-detection
  - https://www.youtube.com/watch?v=5erqWdlhQLA
+
+GO Project report card generator
+ - https://goreportcard.com/
