@@ -35,6 +35,8 @@
 
 - https://jvns.ca/blog/2016/10/10/what-even-is-a-container/ 
 
+- Running multiple process inside a container using supervisord
+  https://advancedweb.hu/supervisor-with-docker-lessons-learned/
 
 Docker networking
 =================
