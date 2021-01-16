@@ -117,6 +117,15 @@ Kubernetes Networking
 Kubernetes Security
 ===================
 - https://github.com/aquasecurity/kube-bench
+- https://trow.io/
+- https://www.paloaltonetworks.com/prisma/cloud
+- https://neuvector.com/
+- https://github.com/quay/clair
+- https://www.aquasec.com/
+- https://github.com/aquasecurity/trivy
+- https://github.com/theupdateframework/notary
+- https://theupdateframework.io/
+- https://goharbor.io/
 
 Kubernetes Controller
 =====================
