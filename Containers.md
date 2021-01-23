@@ -38,6 +38,9 @@
 - Running multiple process inside a container using supervisord
   https://advancedweb.hu/supervisor-with-docker-lessons-learned/
 
+- How to run as a non-root inside Docker container
+  https://www.yegor256.com/2014/08/29/docker-non-root.html
+
 Docker networking
 =================
 - https://runnable.com/docker/basic-docker-networking
