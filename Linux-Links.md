@@ -10,3 +10,7 @@ Linux Namespaces
 =================
 - https://man7.org/linux/man-pages/man7/namespaces.7.html
 - https://blogs.igalia.com/dpino/2016/04/10/network-namespaces/
+
+Makefile
+==========
+- Assign standard exit status to a makefile -> https://askubuntu.com/questions/93499/assign-standard-exit-status-to-a-makefile-variable
