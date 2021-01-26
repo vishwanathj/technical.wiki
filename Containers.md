@@ -41,6 +41,10 @@
 - How to run as a non-root inside Docker container
   https://www.yegor256.com/2014/08/29/docker-non-root.html
 
+Podman on Mac
+=============
+- https://gist.github.com/sagittaros/94d170ef5d7861c66b04026ca4079d0b
+
 Docker networking
 =================
 - https://runnable.com/docker/basic-docker-networking
