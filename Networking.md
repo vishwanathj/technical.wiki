@@ -14,3 +14,6 @@ Firewalld:
 TCPDUMP:
 - https://opensource.com/article/18/10/introduction-tcpdump
 - https://danielmiessler.com/study/tcpdump/
+
+Linux Bridge
+- https://goyalankit.com/blog/linux-bridge
