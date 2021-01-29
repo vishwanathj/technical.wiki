@@ -1,0 +1,1 @@
+- https://productcoalition.com/how-to-write-epics-and-user-stories-best-practice-1de5b983900
