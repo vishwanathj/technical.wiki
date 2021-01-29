@@ -107,6 +107,8 @@ Kubernetes Certification Related:
 - https://github.com/dgkanatsios/CKAD-exercises
 - https://codeburst.io/kubernetes-ckad-weekly-challenges-overview-and-tips-7282b36a2681 -> CKAD
 
+- https://www.stackrox.com/post/2020/12/cks-certification-study-guide-cluster-setup-in-kubernetes/
+
 
 Kubernetes Networking
 ====================
