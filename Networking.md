@@ -6,6 +6,8 @@ IPv6 related
 
 Virtual Networking
 - https://developers.redhat.com/blog/2018/10/22/introduction-to-linux-interfaces-for-virtual-networking/
+- https://developers.redhat.com/blog/2019/05/17/an-introduction-to-linux-virtual-interfaces-tunnels/
+- https://www.packetflow.co.uk/virtual-networking-devices-tun-tap-and-veth-pairs-explained/#h1-tun-tap
 
 Firewalld:
 - https://www.digitalocean.com/community/tutorials/how-to-set-up-a-firewall-using-firewalld-on-centos-7
@@ -17,6 +19,3 @@ TCPDUMP:
 
 Linux Bridge
 - https://goyalankit.com/blog/linux-bridge
-
-Virtual Networking Devices
-- https://www.packetflow.co.uk/virtual-networking-devices-tun-tap-and-veth-pairs-explained/#h1-tun-tap
