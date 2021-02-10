@@ -19,3 +19,6 @@ TCPDUMP:
 
 Linux Bridge
 - https://goyalankit.com/blog/linux-bridge
+
+Hairpinning
+- https://en.wikipedia.org/wiki/Hairpinning
