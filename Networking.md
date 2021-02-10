@@ -17,3 +17,6 @@ TCPDUMP:
 
 Linux Bridge
 - https://goyalankit.com/blog/linux-bridge
+
+Virtual Networking Devices
+- https://www.packetflow.co.uk/virtual-networking-devices-tun-tap-and-veth-pairs-explained/#h1-tun-tap
