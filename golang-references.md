@@ -42,6 +42,7 @@
 - BDD tests
   - https://lanre.wtf/blog/2017/06/23/expressive-testing-go/
   - example of running a specific test in ginkgo `go test -ginkgo.focus="<replace with text in It>"`
+  - https://www.bojankomazec.com/2019/08/testing-go-with-ginkgo.html 
 
 - Channel testing
   - https://www.sidorenko.io/post/2019/01/testing-of-functions-with-channels-in-go/
