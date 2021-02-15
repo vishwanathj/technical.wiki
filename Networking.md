@@ -22,3 +22,6 @@ Linux Bridge
 
 Hairpinning
 - https://en.wikipedia.org/wiki/Hairpinning
+
+IPTables
+- https://www.ubuntupit.com/useful-and-simple-iptables-rules-for-linux-administrator/#:~:text=One%20of%20the%20primary%20use%20of%20iptables%20in,listing%20some%20appropriate%20examples%20of%20such%20commands.%2015.
