@@ -25,3 +25,6 @@ Hairpinning
 
 IPTables
 - https://www.ubuntupit.com/useful-and-simple-iptables-rules-for-linux-administrator/#:~:text=One%20of%20the%20primary%20use%20of%20iptables%20in,listing%20some%20appropriate%20examples%20of%20such%20commands.%2015.
+
+Dynamic routing protocols
+- https://campus.barracuda.com/product/nextgenfirewallf/doc/53248454/dynamic-routing-protocols-ospf-rip-bgp/#h4_a7c440c3
