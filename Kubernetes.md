@@ -117,6 +117,7 @@ Kubernetes Networking
 - https://itnext.io/kubernetes-networking-behind-the-scenes-39a1ab1792bb
 - https://networkbuilders.intel.com/intel-technologies/container-experience-kits
 - https://docs.projectcalico.org/security/calico-network-policy
+- https://blog.kintone.io/entry/coilv2
 
 Kubernetes Network Policies examples
 ====================================
