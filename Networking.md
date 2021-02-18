@@ -29,3 +29,6 @@ IPTables
 Dynamic routing protocols
 - https://campus.barracuda.com/product/nextgenfirewallf/doc/53248454/dynamic-routing-protocols-ospf-rip-bgp/#h4_a7c440c3
 - https://blog.kintone.io/entry/bgp
+
+Reading Routes
+- http://linux-ip.net/html/basic-reading.html
