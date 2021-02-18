@@ -118,6 +118,7 @@ Kubernetes Networking
 - https://networkbuilders.intel.com/intel-technologies/container-experience-kits
 - https://docs.projectcalico.org/security/calico-network-policy
 - https://blog.kintone.io/entry/coilv2
+- https://ronaknathani.com/blog/2020/08/how-a-kubernetes-pod-gets-an-ip-address/
 
 Kubernetes Network Policies examples
 ====================================
