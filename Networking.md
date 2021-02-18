@@ -35,3 +35,5 @@ Reading Routes
 - https://opensource.com/business/16/8/introduction-linux-network-routing
 - https://www.geeksforgeeks.org/route-command-in-linux-with-examples/
 - https://www.thegeekstuff.com/2012/04/ip-routing-intro/
+- https://www.thegeekstuff.com/2012/04/route-examples/
+- https://www.thegeekstuff.com/2012/05/route-flags/
