@@ -121,6 +121,7 @@ Kubernetes Networking
 - https://ronaknathani.com/blog/2020/08/how-a-kubernetes-pod-gets-an-ip-address/
 - https://blog.mbrt.dev/2017-10-01-demystifying-container-networking/
 - https://medium.com/@anilkreddyr/kubernetes-with-flannel-understanding-the-networking-part-1-7e1fe51820e4
+- https://msazure.club/flannel-networking-demystify/
 
 Kubernetes Network Policies examples
 ====================================
