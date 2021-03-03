@@ -146,6 +146,7 @@ Kubernetes Controller
 - https://github.com/kubernetes/sample-controller
 - https://engineering.bitnami.com/articles/a-deep-dive-into-kubernetes-controllers.html
 - https://github.com/kubernetes/sample-apiserver
+- https://hackernoon.com/level-triggering-and-reconciliation-in-kubernetes-1f17fe30333d
 
 Kubernetes Debug
 =================
