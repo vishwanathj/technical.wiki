@@ -52,6 +52,12 @@ OVN
 - http://www.openvswitch.org//support/boston2017/1150-ovn-gateways-ipv6.pdf
 - https://github.com/alauda/kube-ovn [alternative to ovn-kubernetes?]
 - https://github.com/opnfv/ovn4nfv-k8s-plugin
+- https://blog.scottlowe.org/2016/12/09/using-ovn-with-kvm-libvirt/
+- https://blog.oddbit.com/post/2019-12-19-ovn-and-dhcp/#simulating-a-dhcp-request-with-ovn-trace
+- https://blogs.rdoproject.org/2016/08/native-dhcp-support-in-ovn/
+- https://docs.openstack.org/networking-ovn/latest/contributor/design/index.html
+- https://docs.openstack.org/networking-ovn/latest/admin/containers.html
+
 
 Docker Hub Links
 =================
