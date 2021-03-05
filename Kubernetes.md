@@ -152,3 +152,7 @@ Kubernetes Debug
 =================
 - https://shuanglu1993.medium.com/how-to-generate-coredump-for-containers-running-with-k8s-1a3f4a7e75b2
 - https://dev.to/mizutani/how-to-get-core-file-of-segmentation-fault-process-in-docker-22ii
+
+Kubernetes Log
+==============
+- https://www.magalix.com/blog/kubernetes-logging-101
