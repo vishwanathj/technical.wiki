@@ -156,3 +156,5 @@ Kubernetes Debug
 Kubernetes Log
 ==============
 - https://www.magalix.com/blog/kubernetes-logging-101
+- https://www.magalix.com/blog/kubernetes-observability-log-aggregation-using-elk-stack
+- https://www.magalix.com/blog/kubernetes-statefulsets-101-state-of-the-pods
