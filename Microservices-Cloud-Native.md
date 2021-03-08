@@ -24,3 +24,8 @@ https://pusher.com/tutorials/microservice-problems-channels
 
 https://www.sdxcentral.com/cloud-native/definitions/what-is-cloud-native-definition/
 
+
+Cloud-Native applications
+==========================
+- https://thenewstack.io/10-key-attributes-of-cloud-native-applications/
+
