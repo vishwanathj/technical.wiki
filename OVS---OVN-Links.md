@@ -63,6 +63,8 @@ OVN
 - https://blog.spinhirne.com/posts/an-introduction-to-ovn/ovn-and-containers/
 - https://blog.spinhirne.com/posts/an-introduction-to-ovn/the-ovn-load-balancer/
 - https://blog.spinhirne.com/posts/an-introduction-to-ovn/the-ovn-gateway-router/#ovn-logical-design
+- https://docs.ovn.org/en/latest/intro/install/general.html?highlight=containers#starting-ovn-central-services-in-containers
+- https://ovs-istokes.readthedocs.io/en/dpdk_merge/howto/docker.html?highlight=containers
 
 Docker Hub Links
 =================
