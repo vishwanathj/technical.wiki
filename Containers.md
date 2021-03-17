@@ -44,6 +44,10 @@
 - Kata containers:
   https://www.thinglink.com/card/1401236075678007299
 
+Securing containers
+===================
+- https://www.redhat.com/en/blog/secure-your-containers-one-weird-trick
+
 Podman on Mac
 =============
 - https://gist.github.com/sagittaros/94d170ef5d7861c66b04026ca4079d0b
