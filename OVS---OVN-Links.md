@@ -57,7 +57,12 @@ OVN
 - https://blogs.rdoproject.org/2016/08/native-dhcp-support-in-ovn/
 - https://docs.openstack.org/networking-ovn/latest/contributor/design/index.html
 - https://docs.openstack.org/networking-ovn/latest/admin/containers.html
-
+- https://ovs-reviews.readthedocs.io/en/latest/tutorials/ovn-basics.html
+- https://www.openvswitch.org/support/dist-docs-2.5/tutorial/OVN-Tutorial.md.html
+- https://developers.redhat.com/blog/2018/11/08/how-to-create-an-open-virtual-network-distributed-gateway-router/
+- https://blog.spinhirne.com/posts/an-introduction-to-ovn/ovn-and-containers/
+- https://blog.spinhirne.com/posts/an-introduction-to-ovn/the-ovn-load-balancer/
+- https://blog.spinhirne.com/posts/an-introduction-to-ovn/the-ovn-gateway-router/#ovn-logical-design
 
 Docker Hub Links
 =================
