@@ -4,3 +4,4 @@
 - https://www.sdxcentral.com/5g/definitions/5g-network-infrastructure/
 - https://www.sdxcentral.com/5g/definitions/what-is-network-slicing/
 - https://www.sdxcentral.com/5g/definitions/5g-network-slicing/
+- https://www.cablefree.net/wirelesstechnology/4glte/lte-4g-5g-radio-access-network-ran/
