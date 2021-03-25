@@ -5,3 +5,4 @@
 - https://www.sdxcentral.com/5g/definitions/what-is-network-slicing/
 - https://www.sdxcentral.com/5g/definitions/5g-network-slicing/
 - https://www.cablefree.net/wirelesstechnology/4glte/lte-4g-5g-radio-access-network-ran/
+- https://www.telefonica.com/documents/737979/145981257/Whitepaper-OpenRAN-Telefonica.pdf/3a160ca9-c325-a3d6-a6da-f9453616144d
