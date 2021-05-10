@@ -8,3 +8,4 @@
 - https://www.telefonica.com/documents/737979/145981257/Whitepaper-OpenRAN-Telefonica.pdf/3a160ca9-c325-a3d6-a6da-f9453616144d
 - https://www.5gtechnologyworld.com/open-ran-functional-splits-explained/
 - http://www.techplayon.com/5g-nr-gnb-logical-architecture-functional-split-options/
+- https://telcocloudbridge.com/blog/open-ran-tutorial/
