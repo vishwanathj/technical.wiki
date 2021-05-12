@@ -50,6 +50,7 @@ https://medium.com/kubernetes-tutorials/kubernetes-dns-for-services-and-pods-664
 
 https://sysdig.com/blog/understanding-how-kubernetes-services-dns-work/
 
+
 Kubernetes Pods
 ===============
 - https://www.ianlewis.org/en/what-are-kubernetes-pods-anyway
@@ -165,3 +166,7 @@ Kubernetes Operators
 =====================
 - https://codeburst.io/kubernetes-operators-by-example-99a77ea4ac43
 - https://sdk.operatorframework.io/docs/advanced-topics/operator-capabilities/operator-capabilities/
+
+Best practices
+==============
+- https://learnk8s.io/production-best-practices
