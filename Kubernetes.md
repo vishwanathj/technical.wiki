@@ -174,3 +174,7 @@ Best practices
 VMs and Kubernetes
 ==================
 - https://opensource.com/article/20/9/vms-kubernetes-kubevirt
+
+KIND
+====
+- https://betterprogramming.pub/accelerate-your-ci-cd-pipelines-with-kubernetes-in-docker-kind-109a67b39c82
