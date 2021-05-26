@@ -122,3 +122,6 @@ Race Detection
 
 GO Project report card generator
  - https://goreportcard.com/
+
+Generate go structs and validation code from JSON schema
+- https://github.com/a-h/generate
