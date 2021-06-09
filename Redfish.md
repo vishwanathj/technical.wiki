@@ -1,2 +1,3 @@
 - https://www.supermicro.com/manuals/other/RedfishRefGuide.pdf
 - https://www.dmtf.org/sites/default/files/standards/documents/DSP2046_2017.0a.pdf
+- https://github.com/DMTF/Redfish-Ansible-Playbooks
