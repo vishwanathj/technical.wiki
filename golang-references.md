@@ -59,6 +59,7 @@
 - Packages && Dependency Management:
    - https://medium.com/rungo/everything-you-need-to-know-about-packages-in-go-b8bac62b74cc
    - https://lucasfcosta.com/2017/02/07/Understanding-Go-Dependency-Management.html
+   - https://medium.com/@fonseka.live/getting-started-with-go-modules-b3dac652066d
 
 - Https and go
    - https://www.kaihag.com/https-and-go/
