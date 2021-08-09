@@ -1,0 +1,1 @@
+- https://blog.turbonomic.com/blog/on-technology/thinking-like-an-architect-understanding-failure-domains
