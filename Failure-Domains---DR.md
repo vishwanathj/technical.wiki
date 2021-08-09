@@ -1,1 +1,2 @@
 - https://blog.turbonomic.com/blog/on-technology/thinking-like-an-architect-understanding-failure-domains
+- https://www.ibm.com/docs/en/flashsystem-a9000/12.3.2?topic=overview-multi-site-high-availability-disaster-recovery
