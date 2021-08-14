@@ -167,6 +167,7 @@ Kubernetes Operators
 =====================
 - https://codeburst.io/kubernetes-operators-by-example-99a77ea4ac43
 - https://sdk.operatorframework.io/docs/advanced-topics/operator-capabilities/operator-capabilities/
+- https://coreos.com/blog/introducing-operators.html
 
 Best practices
 ==============
