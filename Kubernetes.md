@@ -169,6 +169,9 @@ Kubernetes Operators
 - https://sdk.operatorframework.io/docs/advanced-topics/operator-capabilities/operator-capabilities/
 - https://coreos.com/blog/introducing-operators.html
 - https://github.com/cncf/tag-app-delivery/blob/eece8f7307f2970f46f100f51932db106db46968/operator-wg/whitepaper/Operator-WhitePaper_v1-0.md
+- https://operator-framework.github.io/olm-book/
+- https://github.com/operator-framework/operator-lifecycle-manager 
+- https://github.com/operator-framework/operator-lifecycle-manager/blob/master/doc/design/philosophy.md
 
 Best practices
 ==============
