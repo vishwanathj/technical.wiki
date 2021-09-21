@@ -37,3 +37,6 @@ Reading Routes
 - https://www.thegeekstuff.com/2012/04/ip-routing-intro/
 - https://www.thegeekstuff.com/2012/04/route-examples/
 - https://www.thegeekstuff.com/2012/05/route-flags/
+
+Network Slicing
+- https://www.gsma.com/futurenetworks/wp-content/uploads/2017/11/GSMA-An-Introduction-to-Network-Slicing.pdf
