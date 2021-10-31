@@ -167,11 +167,16 @@ Kubernetes Operators
 =====================
 - https://codeburst.io/kubernetes-operators-by-example-99a77ea4ac43
 - https://sdk.operatorframework.io/docs/advanced-topics/operator-capabilities/operator-capabilities/
+- https://sdk.operatorframework.io/docs/overview/project-layout/
 - https://coreos.com/blog/introducing-operators.html
 - https://github.com/cncf/tag-app-delivery/blob/eece8f7307f2970f46f100f51932db106db46968/operator-wg/whitepaper/Operator-WhitePaper_v1-0.md
 - https://operator-framework.github.io/olm-book/
 - https://github.com/operator-framework/operator-lifecycle-manager 
 - https://github.com/operator-framework/operator-lifecycle-manager/blob/master/doc/design/philosophy.md
+- https://sdk.operatorframework.io/docs/overview/cheat-sheet/
+- https://github.com/operator-framework/operator-registry
+- https://olm.operatorframework.io/docs/getting-started/
+- https://www.redhat.com/cms/managed-files/cl-oreilly-kubernetes-operators-ebook-f21452-202001-en_2.pdf
 
 Best practices
 ==============
