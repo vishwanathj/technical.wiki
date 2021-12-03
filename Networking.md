@@ -40,3 +40,7 @@ Reading Routes
 
 Network Slicing
 - https://www.gsma.com/futurenetworks/wp-content/uploads/2017/11/GSMA-An-Introduction-to-Network-Slicing.pdf
+
+DNS/DHCP
+- https://fedoramagazine.org/dnsmasq-provide-dns-dhcp-services/
+- https://www.howtoforge.com/how-to-setup-local-dns-server-using-dnsmasq-on-ubuntu-20-04/
