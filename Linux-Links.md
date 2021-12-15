@@ -13,6 +13,11 @@ Linux Namespaces
 - https://man7.org/linux/man-pages/man7/namespaces.7.html
 - https://blogs.igalia.com/dpino/2016/04/10/network-namespaces/
 
+Adding new disk to CentOS Volume Group and Logical Volume
+==============================
+- https://www.techotopia.com/index.php/Adding_a_New_Disk_to_a_CentOS_Volume_Group_and_Logical_Volume (https://stackoverflow.com/questions/26305376/resize2fs-bad-magic-number-in-super-block-while-trying-to-open)
+- https://www.techotopia.com/index.php/Adding_a_New_Disk_Drive_to_a_CentOS_System
+
 Makefile
 ==========
 - Assign standard exit status to a makefile -> https://askubuntu.com/questions/93499/assign-standard-exit-status-to-a-makefile-variable
