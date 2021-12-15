@@ -191,3 +191,8 @@ VMs and Kubernetes
 KIND
 ====
 - https://betterprogramming.pub/accelerate-your-ci-cd-pipelines-with-kubernetes-in-docker-kind-109a67b39c82
+
+OpenShift
+=========
+- Assisted Installer --> https://cloudcult.dev/creating-openshift-clusters-with-the-assisted-service-api/ 
+- Assisted Installer --> https://generator.swagger.io/?url=https://raw.githubusercontent.com/openshift/assisted-service/master/swagger.yaml
