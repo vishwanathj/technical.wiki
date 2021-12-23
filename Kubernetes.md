@@ -72,6 +72,8 @@ Install
 
 - https://rudimartinsen.com/2020/08/08/setting-up-a-kubernetes-cluster-vms/
 
+- https://www.techbeatly.com/build-your-own-multi-node-kubernetes-cluster-with-ubuntu20-on-virtualbox/
+
 - Vagrant Install links
 
    - https://github.com/LocusInnovations/k8s-vagrant-virtualbox
