@@ -70,6 +70,8 @@ Install
 
 - https://medium.com/@anthonyganga/getting-started-with-helm-tiller-in-kubernetes-part-one-3250aa99c6ac
 
+- https://rudimartinsen.com/2020/08/08/setting-up-a-kubernetes-cluster-vms/
+
 - Vagrant Install links
 
    - https://github.com/LocusInnovations/k8s-vagrant-virtualbox
