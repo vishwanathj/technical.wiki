@@ -10,3 +10,4 @@
 - https://www.5gtechnologyworld.com/open-ran-functional-splits-explained/
 - http://www.techplayon.com/5g-nr-gnb-logical-architecture-functional-split-options/
 - https://telcocloudbridge.com/blog/open-ran-tutorial/
+- [New Transport Network Architectures for 5G RAN](https://www.fujitsu.com/us/Images/New-Transport-Network-Architectures-for-5G-RAN.pdf)
