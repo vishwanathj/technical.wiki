@@ -1,5 +1,5 @@
 - https://www.rcrwireless.com/20201004/open_ran/5-open-ran-terms-to-know
-- https://www.keysight.com/us/en/assets/7018-06171/brochures/5992-2996.pdf
+- [5G Terms and Acronyms](https://www.keysight.com/us/en/assets/7018-06171/brochures/5992-2996.pdf)
 - https://www.nokia.com/about-us/newsroom/articles/open-ran-explained/
 - https://www.sdxcentral.com/5g/definitions/5g-network-infrastructure/
 - https://www.sdxcentral.com/5g/definitions/what-is-network-slicing/
