@@ -11,3 +11,7 @@
 - http://www.techplayon.com/5g-nr-gnb-logical-architecture-functional-split-options/
 - https://telcocloudbridge.com/blog/open-ran-tutorial/
 - [New Transport Network Architectures for 5G RAN](https://www.fujitsu.com/us/Images/New-Transport-Network-Architectures-for-5G-RAN.pdf)
+- [O-RAN: Towards an Open and Smart RAN](https://static1.squarespace.com/static/5ad774cce74940d7115044b0/t/5bc79b371905f4197055e8c6/1539808057078/O-RAN+WP+FInal+181017.pdf)
+- [5G Latency- You wished you knew it before!](https://telcocloudbridge.com/blog/5g-latency-you-wished-you-knew-it-before/)
+- [O-RAN Architecture & the SMO](https://www.aarnanetworks.com/post/o-ran-architecture-the-smo)
+- [Node B, ENodeB and GNB](https://commsbrief.com/what-is-the-difference-between-node-b-enodeb-ng-enb-and-gnb/)
