@@ -131,6 +131,8 @@ Kubernetes Networking
 - https://msazure.club/flannel-networking-demystify/
 - https://eevans.co/blog/deconstructing-kubernetes-networking/
 - https://www.bmc.com/blogs/kubernetes-networking/
+- https://github.com/containernetworking/cni/blob/master/SPEC.md
+- https://www.cni.dev/docs/
 
 Kubernetes Network Policies examples
 ====================================
@@ -184,6 +186,11 @@ Kubernetes Operators
 - https://olm.operatorframework.io/docs/getting-started/
 - https://www.redhat.com/cms/managed-files/cl-oreilly-kubernetes-operators-ebook-f21452-202001-en_2.pdf
 
+High Performance related
+========================
+- https://builders.intel.com/docs/networkbuilders/cpu-pin-and-isolation-in-kubernetes-app-note.pdf
+- https://networkbuilders.intel.com/solutionslibrary/adv-network-features-in-kubernetes-app-note
+
 Best practices
 ==============
 - https://learnk8s.io/production-best-practices
@@ -200,3 +207,4 @@ OpenShift
 =========
 - Assisted Installer --> https://cloudcult.dev/creating-openshift-clusters-with-the-assisted-service-api/ 
 - Assisted Installer --> https://generator.swagger.io/?url=https://raw.githubusercontent.com/openshift/assisted-service/master/swagger.yaml
+- https://luis-javier-arizmendi-alonso.medium.com/enhanced-platform-awareness-epa-in-openshift-bonus-track-performance-addon-operator-763c6b3aa65b
