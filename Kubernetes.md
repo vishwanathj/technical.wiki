@@ -133,6 +133,7 @@ Kubernetes Networking
 - https://www.bmc.com/blogs/kubernetes-networking/
 - https://github.com/containernetworking/cni/blob/master/SPEC.md
 - https://www.cni.dev/docs/
+- https://www.getambassador.io/learn/kubernetes-ingress/kubernetes-ingress-nodeport-load-balancers-and-ingress-controllers/ 
 
 Kubernetes Network Policies examples
 ====================================
@@ -208,3 +209,8 @@ OpenShift
 - Assisted Installer --> https://cloudcult.dev/creating-openshift-clusters-with-the-assisted-service-api/ 
 - Assisted Installer --> https://generator.swagger.io/?url=https://raw.githubusercontent.com/openshift/assisted-service/master/swagger.yaml
 - https://luis-javier-arizmendi-alonso.medium.com/enhanced-platform-awareness-epa-in-openshift-bonus-track-performance-addon-operator-763c6b3aa65b
+- [Metal Dev Scripts](https://github.com/openshift-metal3/dev-scripts/blob/master/README.md)
+- https://cloud.redhat.com/blog/assisted-installer-on-premise-deep-dive
+- https://cloud.redhat.com/blog/openshift-architectures-for-the-edge-with-openshift-4.6
+- https://cloud.redhat.com/learn/topics/edge
+- https://docs.openshift.com/container-platform/4.9/nodes/edge/nodes-edge-remote-workers.html#nodes-edge-remote-workers-strategies_nodes-edge-remote-workers
