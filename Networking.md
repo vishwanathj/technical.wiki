@@ -45,3 +45,6 @@ DNS/DHCP
 - https://fedoramagazine.org/dnsmasq-provide-dns-dhcp-services/
 - https://www.howtoforge.com/how-to-setup-local-dns-server-using-dnsmasq-on-ubuntu-20-04/
 - https://www.tecmint.com/setup-a-dns-dhcp-server-using-dnsmasq-on-centos-rhel/
+
+MACVLAN/IPVLAN
+- https://sreeninet.wordpress.com/2016/05/29/macvlan-and-ipvlan/
