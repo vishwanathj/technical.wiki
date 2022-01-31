@@ -15,3 +15,7 @@
 - [5G Latency- You wished you knew it before!](https://telcocloudbridge.com/blog/5g-latency-you-wished-you-knew-it-before/)
 - [O-RAN Architecture & the SMO](https://www.aarnanetworks.com/post/o-ran-architecture-the-smo)
 - [Node B, ENodeB and GNB](https://commsbrief.com/what-is-the-difference-between-node-b-enodeb-ng-enb-and-gnb/)
+
+FlexRAN
+========
+- https://networks.inf.ed.ac.uk/flexran/ 
