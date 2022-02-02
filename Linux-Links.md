@@ -21,3 +21,7 @@ Adding new disk to CentOS Volume Group and Logical Volume
 Makefile
 ==========
 - Assign standard exit status to a makefile -> https://askubuntu.com/questions/93499/assign-standard-exit-status-to-a-makefile-variable
+
+RHEL RHCSA
+==========
+- https://www.youtube.com/watch?v=j1bEMJTeYSE
