@@ -152,6 +152,7 @@ Kubernetes Security
 - https://theupdateframework.io/
 - https://goharbor.io/
 - https://media.defense.gov/2021/Aug/03/2002820425/-1/-1/1/CTR_KUBERNETES%20HARDENING%20GUIDANCE.PDF
+- https://www.redhat.com/en/resources/layered-approach-container-kubernetes-security-whitepaper
 
 Kubernetes Controller
 =====================
