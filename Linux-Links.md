@@ -25,3 +25,7 @@ Makefile
 RHEL RHCSA
 ==========
 - https://www.youtube.com/watch?v=j1bEMJTeYSE
+
+Linux diagnostics
+=================
+- https://www.2daygeek.com/xsos-a-tool-to-read-sosreport-in-linux/ 
