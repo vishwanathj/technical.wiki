@@ -116,6 +116,9 @@ Kubernetes Certification Related:
 
 - https://www.stackrox.com/post/2020/12/cks-certification-study-guide-cluster-setup-in-kubernetes/
 
+Kubernetes Network simulations
+==============================
+- https://networkop.co.uk/post/2018-11-k8s-topo-p1/
 
 Kubernetes Networking
 ====================
