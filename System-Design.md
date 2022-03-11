@@ -1,1 +1,3 @@
 - https://github.com/Jeevan-kumar-Raj/Grokking-System-Design
+- https://akshay-iyangar.github.io/system-design/
+- https://github.com/sharanyaa/grok_sdi_educative
