@@ -52,6 +52,7 @@ Podman on Mac
 =============
 - https://gist.github.com/sagittaros/94d170ef5d7861c66b04026ca4079d0b
 - https://docs.podman.io/en/latest/markdown/podman-play-kube.1.html
+- https://www.redhat.com/sysadmin/podman-play-kube-updates
 
 Docker networking
 =================
