@@ -12,6 +12,7 @@ Linux Namespaces
 =================
 - https://man7.org/linux/man-pages/man7/namespaces.7.html
 - https://blogs.igalia.com/dpino/2016/04/10/network-namespaces/
+- https://www.nginx.com/blog/what-are-namespaces-cgroups-how-do-they-work/
 
 Adding new disk to CentOS Volume Group and Logical Volume
 ==============================
