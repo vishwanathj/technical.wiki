@@ -55,6 +55,11 @@ Kubernetes Pods
 ===============
 - https://www.ianlewis.org/en/what-are-kubernetes-pods-anyway
 
+
+Kubernetes API
+==============
+- https://iximiuz.com/en/posts/kubernetes-api-call-simple-http-client/ 
+
 Install
 ========
 
