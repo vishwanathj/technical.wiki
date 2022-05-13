@@ -35,6 +35,9 @@
 
 - https://jvns.ca/blog/2016/10/10/what-even-is-a-container/ 
 
+- Restarting a container on Reboot with Podman and Systemd
+  https://www.tutorialworks.com/podman-systemd/
+
 - Running multiple process inside a container using supervisord
   https://advancedweb.hu/supervisor-with-docker-lessons-learned/
 
