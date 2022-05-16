@@ -55,3 +55,6 @@ eBPF
 
 RHEL IP Command cheat sheet
 - https://access.redhat.com/sites/default/files/attachments/rh_ip_command_cheatsheet_1214_jcs_print.pdf
+
+Using nmcli to assign IP address
+- https://www.tecmint.com/nmcli-configure-network-connection/
