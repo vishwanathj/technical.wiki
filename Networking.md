@@ -58,3 +58,4 @@ RHEL IP Command cheat sheet
 
 Using nmcli to assign IP address
 - https://www.tecmint.com/nmcli-configure-network-connection/
+- https://www.golinuxcloud.com/nmcli-command-examples-cheatsheet-centos-rhel/
