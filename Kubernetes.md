@@ -198,6 +198,7 @@ Kubernetes Operators
 - https://github.com/operator-framework/operator-registry
 - https://olm.operatorframework.io/docs/getting-started/
 - https://www.redhat.com/cms/managed-files/cl-oreilly-kubernetes-operators-ebook-f21452-202001-en_2.pdf
+- https://access.redhat.com/documentation/en-us/openshift_container_platform/4.9/html/operators/operators-overview
 
 High Performance related
 ========================
