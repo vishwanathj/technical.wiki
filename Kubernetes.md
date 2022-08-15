@@ -199,6 +199,8 @@ Kubernetes Operators
 - https://olm.operatorframework.io/docs/getting-started/
 - https://www.redhat.com/cms/managed-files/cl-oreilly-kubernetes-operators-ebook-f21452-202001-en_2.pdf
 - https://access.redhat.com/documentation/en-us/openshift_container_platform/4.9/html/operators/operators-overview
+- [Generically working with kubernetes resources in Go](https://itnext.io/generically-working-with-kubernetes-resources-in-go-53bce678f887)
+- [Build, Test, and Automate a Kubernetes Interfacing Application in Go](https://betterprogramming.pub/build-test-and-automate-a-kubernetes-interfacing-application-in-go-da71e4d5aaef)
 
 High Performance related
 ========================
