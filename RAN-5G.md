@@ -17,6 +17,7 @@
 - [Node B, ENodeB and GNB](https://commsbrief.com/what-is-the-difference-between-node-b-enodeb-ng-enb-and-gnb/)
 - [Timing and synchronization in a 5G world](https://assets.ctfassets.net/wcxs9ap8i19s/NMWioyJa4hINjqrOzNZfz/918a2b5e6a4134332da26b20a680485b/EB-Timing-and-Synchronization-in-a-5G-World.pdf)
 - [Difference between PTP and synchronous ethernet](https://frame.co.uk/understanding-the-difference-between-ptp-and-synchronous-ethernet/)
+- https://www.stl.tech/blog/understanding-o-ran-from-the-basics/
 
 FlexRAN
 ========
