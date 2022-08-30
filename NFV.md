@@ -1,5 +1,6 @@
 - https://osm.etsi.org/docs/vnf-onboarding-guidelines/02-day0.html
 - https://www.techplayon.com/day-0-day-1-day-2-configuration-for-cloud-networks/
+- https://codilime.com/blog/day-0-day-1-day-2-the-software-lifecycle-in-the-cloud-age/
 - https://www.newscaststudio.com/2020/03/06/orchestration-and-workflow-whats-the-difference/
 - https://www.cloudqubes.com/insights/nfv/what-is-vnf-onboarding/
 - https://www.redhat.com/en/topics/cloud-native-apps/vnf-and-cnf-whats-the-difference
