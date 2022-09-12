@@ -15,6 +15,7 @@ Linux Namespaces
 - https://www.nginx.com/blog/what-are-namespaces-cgroups-how-do-they-work/
 - https://www.toptal.com/linux/separation-anxiety-isolating-your-system-with-linux-namespaces
 - https://blog.quarkslab.com/digging-into-linux-namespaces-part-1.html
+- https://medium.com/@teddyking/linux-namespaces-850489d3ccf
 
 Adding new disk to CentOS Volume Group and Logical Volume
 ==============================
