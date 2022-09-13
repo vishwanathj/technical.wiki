@@ -230,3 +230,4 @@ OpenShift
 - https://cloud.redhat.com/learn/topics/edge
 - https://docs.openshift.com/container-platform/4.9/nodes/edge/nodes-edge-remote-workers.html#nodes-edge-remote-workers-strategies_nodes-edge-remote-workers
 - https://kenmoini.com/post/2022/01/disconnected-openshift-assisted-installer-service/#mirroring-the-openshift-assisted-installer-service
+- GitOps -> https://mobb.ninja/docs/demos/gitops/
