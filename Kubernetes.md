@@ -57,6 +57,7 @@ Kubernetes cluster backup automation
 Kubernetes Pods
 ===============
 - https://www.ianlewis.org/en/what-are-kubernetes-pods-anyway
+- https://www.reddit.com/r/devops/comments/ie1hdu/k8s_run_bash_script_after_pod_is_created/
 
 
 Kubernetes API
