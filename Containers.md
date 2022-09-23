@@ -58,6 +58,10 @@ Podman on Mac
 - https://www.redhat.com/sysadmin/podman-play-kube-updates
 - https://mohitgoyal.co/2021/06/05/configure-pods-to-run-as-systemd-services-with-podman/
 
+Podman ANsible
+==============
+- https://github.com/ikke-t/podman-container-systemd
+
 Docker networking
 =================
 - https://runnable.com/docker/basic-docker-networking
