@@ -64,6 +64,10 @@ Kubernetes API
 ==============
 - https://iximiuz.com/en/posts/kubernetes-api-call-simple-http-client/ 
 
+Kubernetes API traffic viewer
+=============================
+- https://github.com/up9inc/mizu
+
 Install
 ========
 
