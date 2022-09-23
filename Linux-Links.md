@@ -4,6 +4,10 @@
 
 - https://averagelinuxuser.com/linux-root-folders-explained/
 
+- https://www.howtoforge.com/linux-chattr-command/
+
+- https://askubuntu.com/questions/623940/network-manager-how-to-stop-nm-updating-etc-resolv-conf 
+
 Fedora
 ======
 - [Install Fedora GUI](https://www.server-world.info/en/note?os=Fedora_31&p=desktop&f=1)
