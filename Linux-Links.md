@@ -42,3 +42,8 @@ Port Forward related
 ====================
 - https://linuxize.com/post/how-to-setup-ssh-tunneling/
 - https://paulbradley.org/firewalld-port-forwarding/
+
+
+IPMI Tool
+=========
+- https://www.tzulo.com/crm/knowledgebase/47/IPMI-and-IPMITOOL-Cheat-sheet.html
