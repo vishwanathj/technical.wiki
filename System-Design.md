@@ -2,3 +2,4 @@
 - https://akshay-iyangar.github.io/system-design/
 - https://github.com/sharanyaa/grok_sdi_educative
 - https://github.com/donnemartin/system-design-primer
+- https://medium.com/@nidhiupreti99/understanding-system-design-of-netflix-backend-architecture-and-cloud-services-b077162e45bc
