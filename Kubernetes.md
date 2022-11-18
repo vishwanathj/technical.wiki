@@ -50,6 +50,10 @@ https://medium.com/kubernetes-tutorials/kubernetes-dns-for-services-and-pods-664
 
 https://sysdig.com/blog/understanding-how-kubernetes-services-dns-work/
 
+Multi-Cluster
+==============
+- https://submariner.io/getting-started/quickstart/kind/
+
 Kubernetes cluster backup automation
 ====================================
 - https://vadosware.io/post/automating-k0s-cluster-backup-with-ansible-and-systemd/
