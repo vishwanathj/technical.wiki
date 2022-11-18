@@ -53,6 +53,7 @@ https://sysdig.com/blog/understanding-how-kubernetes-services-dns-work/
 Multi-Cluster
 ==============
 - https://submariner.io/getting-started/quickstart/kind/
+- https://piotrminkowski.com/2021/07/08/kubernetes-multicluster-with-kind-and-submariner/
 
 Kubernetes cluster backup automation
 ====================================
