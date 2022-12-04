@@ -50,6 +50,10 @@ https://medium.com/kubernetes-tutorials/kubernetes-dns-for-services-and-pods-664
 
 https://sysdig.com/blog/understanding-how-kubernetes-services-dns-work/
 
+Kubernetes and POSTMAN client
+=============================
+- https://blog.postman.com/kubernetes-tutorial/
+
 Multi-Cluster
 ==============
 - https://submariner.io/getting-started/quickstart/kind/
