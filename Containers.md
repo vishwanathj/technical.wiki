@@ -71,3 +71,7 @@ Docker networking
 Containerlab
 ============
 - https://containerlab.dev/#join-us
+
+Container Registries
+====================
+- https://oras.land/
