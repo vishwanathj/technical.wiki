@@ -47,3 +47,7 @@ Port Forward related
 IPMI Tool
 =========
 - https://www.tzulo.com/crm/knowledgebase/47/IPMI-and-IPMITOOL-Cheat-sheet.html
+
+Ubuntu
+======
+- https://phoenixnap.com/kb/how-to-install-a-gui-on-ubuntu
