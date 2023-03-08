@@ -75,3 +75,7 @@ Containerlab
 Container Registries
 ====================
 - https://oras.land/
+
+Podman vs Docker
+================
+- https://www.lambdatest.com/blog/podman-vs-docker/
