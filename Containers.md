@@ -52,6 +52,7 @@
 Securing containers
 ===================
 - https://www.redhat.com/en/blog/secure-your-containers-one-weird-trick
+- https://www.redhat.com/sysadmin/privileged-flag-container-engines
 
 # Podman
 - https://www.tutorialworks.com/podman-rootless-volumes/
