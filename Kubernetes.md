@@ -96,6 +96,8 @@ Install
 
 - https://www.techbeatly.com/build-your-own-multi-node-kubernetes-cluster-with-ubuntu20-on-virtualbox/
 
+- https://balaskas.gr/blog/2022/08/31/creating-a-kubernetes-cluster-with-kubeadm-on-ubuntu-2204-lts/
+
 - Vagrant Install links
 
    - https://github.com/LocusInnovations/k8s-vagrant-virtualbox
