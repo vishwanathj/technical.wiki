@@ -25,3 +25,7 @@ https://jdhao.github.io/2019/01/17/tmux_plugin_management/
 # M1 Chip related
 
 https://ryan.himmelwright.net/post/install-podman-m1-mac/
+
+# Podman related
+
+https://medium.com/intuit-engineering/how-to-getting-podman-to-correctly-mount-a-native-folder-on-a-mac-73eb2a4ee317
