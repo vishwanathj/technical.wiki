@@ -6,3 +6,4 @@
 - https://www.newscaststudio.com/2020/03/06/orchestration-and-workflow-whats-the-difference/
 - https://www.cloudqubes.com/insights/nfv/what-is-vnf-onboarding/
 - https://www.redhat.com/en/topics/cloud-native-apps/vnf-and-cnf-whats-the-difference
+- https://telcocloudbridge.com/blog/a-beginners-guide-to-nfv-management-orchestration-mano/
