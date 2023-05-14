@@ -106,6 +106,10 @@ Install
    
    - https://www.exxactcorp.com/blog/HPC/building-a-kubernetes-cluster-using-vagrant
 
+- Ansible Install links
+   
+   - https://github.com/kairen/kubeadm-ansible
+
 
 kubernetes sample commands:
 ===========================
