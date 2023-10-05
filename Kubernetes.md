@@ -207,6 +207,7 @@ Kubernetes Log
 
 Kubernetes Operators
 =====================
+- https://nakamasato.medium.com/kubernetes-operator-series-1-controller-runtime-aa50d1d93c5c
 - https://codeburst.io/kubernetes-operators-by-example-99a77ea4ac43
 - https://sdk.operatorframework.io/docs/advanced-topics/operator-capabilities/operator-capabilities/
 - https://sdk.operatorframework.io/docs/overview/project-layout/
