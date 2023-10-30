@@ -19,6 +19,10 @@
 - [Difference between PTP and synchronous ethernet](https://frame.co.uk/understanding-the-difference-between-ptp-and-synchronous-ethernet/)
 - https://www.stl.tech/blog/understanding-o-ran-from-the-basics/
 
+O-RAN
+=====
+- https://www.parallelwireless.com/wp-content/uploads/1-OpenRAN-101-Series-What-Why-How-When.pdf
+
 FlexRAN
 ========
 - https://networks.inf.ed.ac.uk/flexran/ 
