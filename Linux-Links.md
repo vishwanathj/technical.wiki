@@ -11,6 +11,7 @@
 Fedora
 ======
 - [Install Fedora GUI](https://www.server-world.info/en/note?os=Fedora_31&p=desktop&f=1)
+- https://www.howtogeek.com/740797/how-to-roll-back-the-kernel-in-linux/
 
 Linux Namespaces
 =================
