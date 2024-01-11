@@ -24,6 +24,7 @@ O-RAN
 - https://www.parallelwireless.com/wp-content/uploads/1-OpenRAN-101-Series-What-Why-How-When.pdf
 - https://www.parallelwireless.com/blog/introduction-to-o-ran-philosophy/
 - https://www.parallelwireless.com/blog/an-overview-of-o-ran-architecture/
+- https://www.telecoms.com/open-ran/a-guide-to-open-ran
 
 FlexRAN
 ========
