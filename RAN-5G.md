@@ -26,6 +26,7 @@ O-RAN
 - https://www.parallelwireless.com/blog/an-overview-of-o-ran-architecture/
 - https://www.telecoms.com/open-ran/a-guide-to-open-ran
 - https://www.keysight.com/us/en/assets/7121-1103/ebooks/The-Essential-Guide-for-Understanding-O-RAN.pdf
+- https://www.whiteboxsolution.com/blog/an-easy-guide-to-open-ran-terminology/
 
 FlexRAN
 ========
