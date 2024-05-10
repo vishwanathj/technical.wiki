@@ -54,6 +54,10 @@ Kubernetes and POSTMAN client
 =============================
 - https://blog.postman.com/kubernetes-tutorial/
 
+Kubernetes GPT
+==============
+- https://github.com/k8sgpt-ai/k8sgpt
+
 Multi-Cluster
 ==============
 - https://submariner.io/getting-started/quickstart/kind/
