@@ -7,3 +7,6 @@
 - https://www.cloudqubes.com/insights/nfv/what-is-vnf-onboarding/
 - https://www.redhat.com/en/topics/cloud-native-apps/vnf-and-cnf-whats-the-difference
 - https://telcocloudbridge.com/blog/a-beginners-guide-to-nfv-management-orchestration-mano/
+
+Openshift & Telco
+- https://www.redhat.com/en/blog/how-to-design-probes-for-telco-low-latency-workloads-in-openshift
