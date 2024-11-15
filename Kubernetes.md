@@ -177,6 +177,8 @@ Kubernetes Networking
 - https://www.cni.dev/docs/
 - https://www.getambassador.io/learn/kubernetes-ingress/kubernetes-ingress-nodeport-load-balancers-and-ingress-controllers/ 
 - https://www.tigera.io/learn/guides/kubernetes-networking/
+- https://medium.com/containerum/kubernetes-networking-easy-or-not-easy-35a1b7beda51
+- https://blog.laputa.io/kubernetes-flannel-networking-6a1cb1f8ec7c
 
 Kubernetes Network Policies examples
 ====================================
